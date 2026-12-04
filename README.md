@@ -88,6 +88,6 @@ python -m examples.qwen_prefill \
 - Youlong Ding (2026). arXiv:2610.25347v1. Related work on tunable noise in Pearl's matrix-multiplication proof of useful work. [On Pearl Blockchain's Proof of Useful Work: Systematization and Flexibility](https://arxiv.org/abs/2610.25347v1)
 - Markku-Juhani O. Saarinen (ed.) and Jean-Philippe Aumasson (2015). RFC 7693. Specification used for BLAKE2s hashing. [The BLAKE2 Cryptographic Hash and Message Authentication Code (MAC)](https://www.rfc-editor.org/rfc/rfc7693)
 - An Yang et al. (2024). arXiv:2412.15115v1. Technical report for the benchmark model family. [Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115v1)
-- DeepSeek-AI (2026). GitHub repository. Design reference for stream dependencies and buffer lifetimes. [DeepInfer: High-performance, large-scale inference framework for DeepSeek models](https://github.com/deepseek-ai/DeepInfer)
+- DeepSeek-AI (2026). [DeepInfer: High-performance, large-scale inference framework for DeepSeek models](https://github.com/deepseek-ai/DeepInfer)
 - Guoxia Wang et al. (2025). International Conference on Learning Representations (ICLR). Related work on sparse attention masks. [FlashMask: Efficient and Rich Mask Extension of FlashAttention](https://proceedings.iclr.cc/paper_files/paper/2025/hash/44c624d8f4e802453ad12593b2aa8e38-Abstract-Conference.html)
 - The FlashMask Authors (2026). GitHub repository. Implementation reference for deriving auxiliary outputs from existing attention intermediates. [FlashMask](https://github.com/PaddlePaddle/FlashMask)
