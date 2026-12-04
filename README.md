@@ -1,16 +1,22 @@
 # PCR — Prefill Computation Reuse
 
-PCR lets a read-only CUDA consumer reuse the packed BF16 QKV output that an LLM already computes during prefill. Attention and the consumer share one projection. The included consumer builds a BLAKE2s output commitment on a side stream and returns a task-bound receipt.
+PCR lets one native LLM prefill serve both inference and a read-only auxiliary task. The current implementation shares packed BF16 QKV between attention and a CUDA consumer, with output commitments as the case study.
 
 ## Architecture
 
 ![PCR architecture showing one packed QKV projection shared by native inference and a read-only commitment consumer](docs/pcr-architecture.png)
 
-The commitment adds a hash pass and extends the lifetime of the shared QKV buffers. The producer performs the same matrix FMA work as native prefill. Verification compares the receipt with an independent replay under the same numeric profile. A fresh-work guarantee requires a separate protocol.
+| Design goal | How PCR achieves it |
+| --- | --- |
+| **Reuse projection work** | The consumer borrows the packed QKV tensor before head splitting and RoPE. Attention and the consumer share the same device storage. For the 24-layer model, prefill still runs **24 native BF16 QKV projections** and adds **zero QKV matrix multiply-accumulates**. |
+| **Preserve inference results** | Attention uses the original projection output. A CUDA event orders the consumer's reads after the projection, and PCR retains the buffer until those reads finish. Across six input cases, all layer receipts matched an independent native replay covering **148,635,648 BF16 QKV values**. The KV caches and last-token logits matched native prefill bit for bit. |
+| **Limit auxiliary overhead** | Inference continues on its original CUDA stream while the commitment runs on a side stream. The default batches up to four equal-sized layer outputs per submission. Each layer has its own BLAKE2s Merkle tree, with the final levels fused in one CUDA thread block per tree. The GPU returns one **32-byte root per layer**. The host binds each root to its task metadata and collects the receipts at request completion. |
+
+The commitment adds a hash pass and extends QKV buffer lifetimes. A verifier can check each receipt by independently replaying the prefill under the same numeric profile. A fresh-work guarantee requires a separate protocol.
 
 ## Benchmark results
 
-**Qwen2.5-0.5B-Instruct · NVIDIA GeForce MX570 · batch size 1 · all 24 layers.** At 2,048 tokens, PCR finishes in **385.12 ms**, or **4.05%** above Native BF16. PCR takes **13.3%** less time than Low-Rank Corrected BF16 + commitment and **39.2%** less than Perturb-and-Recompute FP32 + commitment. All six input cases match native QKV, KV cache, and last-token logits bit for bit under PCR.
+**Qwen2.5-0.5B-Instruct · NVIDIA GeForce MX570 · batch size 1 · all 24 layers.** At 2,048 tokens, PCR finishes in **385.12 ms**, or **4.05%** above Native BF16. PCR takes **13.3%** less time than Low-Rank Corrected BF16 + commitment and **39.2%** less than Perturb-and-Recompute FP32 + commitment.
 
 | Metric | 1. Native<br>BF16 | 2. Low-Rank<br>Corrected BF16 | 3. Perturb-and-<br>Recompute FP32 | **4. PCR** | 5. Low-Rank<br>Corrected BF16<br>+ commitment | 6. Perturb-and-<br>Recompute FP32<br>+ commitment |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -48,6 +54,23 @@ Latency averages the medians of two input windows, with nine trials for prepared
 
 Low-Rank Corrected BF16 multiplies BF16-encoded operands and corrects the FP32 result. Perturb-and-Recompute FP32 runs two ordered FP32 products and returns the clean result in BF16.
 
+### Matched QKV reuse ablation
+
+Both matched configurations hash the same packed BF16 QKV bytes with the same side-stream schedule and four-layer batches. The duplicate-projection control runs a second BF16 projection on the producer stream for commitment. Both configurations feed the first projection to attention. B1 and B4 are hash submission batches of one and four layers, respectively.
+
+| Metric | Native BF16 | Duplicate projection<br>side stream · B4 | **PCR reuse**<br>**side stream · B4** | Reuse<br>side stream · B1 | Reuse<br>same stream · B4 | Reuse<br>same stream · B1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full prefill · 128 tokens · ms | 47.58 | 55.18 | **56.19** | 73.68 | 62.01 | 71.22 |
+| Full prefill · 512 tokens · ms | 105.45 | 140.42 | **131.54** | 168.69 | 127.74 | 153.32 |
+| Full prefill · 2,048 tokens · ms | 369.25 | 399.55 | **383.87** | 389.57 | 386.23 | 393.41 |
+| Packed QKV projections per prefill | 24 | 48 | **24** | 24 | 24 | 24 |
+| Extra QKV multiply-accumulate terms · 2,048 tokens · billion | 0.00 | 50.73 | **0.00** | 0.00 | 0.00 | 0.00 |
+| Peak Torch allocation increase · 2,048 tokens · MiB | 110.58 | 218.58 | **214.14** | 197.02 | 205.14 | 196.92 |
+
+At 2,048 tokens, PCR saves **15.68 ms (3.92%)** versus the duplicate-projection control and adds **14.62 ms (3.96%)** over native prefill. It is faster than the duplicate-projection control in all 18 randomized trial blocks at this length. At 128 tokens, PCR is 1.01 ms slower than the matched control. On the side stream, batching four layers improves latency at all three lengths. The side-stream effect varies by input length.
+
+The ablation uses the same checkpoint, GPU, and input batch size as the main benchmark. Latency is the mean of the two input-window medians, with nine randomized trials per window and completion at logits, KV cache, and receipt readiness. Across the five commitment configurations, all 720 receipts match the independent CPU reference, and the last-token logits and KV cache match native prefill bit for bit. The duplicate QKV tensors also match the original tensors bit for bit. Peak Torch allocation growth averages separate probes above a shared warmed state. [Raw trial data](benchmarks/results/qkv-reuse-ablation.json)
+
 ## Quick start
 
 Use Python 3.10+, CUDA-enabled PyTorch, and a local BF16 Qwen2 checkpoint.
@@ -59,11 +82,10 @@ python -m examples.qwen_prefill \
   --tokens 128 --verify-roots
 ```
 
-
-
 ## References
 
 - Ilan Komargodski and Omri Weinstein (2025). Low-rank encoding and correction used by the numerical baseline. [Proofs of Useful Work from Arbitrary Matrix Multiplication](https://arxiv.org/abs/2504.09971v4)
+- Youlong Ding (2026). Related work on tunable noise in Pearl's matrix-multiplication proof of useful work. [On Pearl Blockchain's Proof of Useful Work: Systematization and Flexibility](https://arxiv.org/abs/2610.25347v1)
 - Markku-Juhani O. Saarinen and Jean-Philippe Aumasson (2015). BLAKE2s specification for the commitment implementation. [RFC 7693](https://www.rfc-editor.org/rfc/rfc7693)
 - Qwen Team (2024). Technical report for the benchmark model family. [Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115)
 - DeepSeek-AI. Design reference for stream dependencies and buffer lifetimes. [DeepInfer](https://github.com/deepseek-ai/DeepInfer)

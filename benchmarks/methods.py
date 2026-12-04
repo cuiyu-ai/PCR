@@ -2,11 +2,10 @@
 
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from types import MappingProxyType
-
-from ._history import _historical_method_id
+from typing import Any
 
 
 @dataclass(frozen=True, slots=True)
@@ -39,16 +38,16 @@ _METHODS = (
 
 CANONICAL_METHOD_IDS = tuple(method.method_id for method in _METHODS)
 METHODS = MappingProxyType({method.method_id: method for method in _METHODS})
+COMPARISON_SCHEMA = 'pcr-comparison-v2'
 
 
 def canonical_method_id(method_id: str) -> str:
-    """Resolve a historical or canonical ID; unknown IDs fail explicitly."""
+    """Validate a benchmark method ID."""
     if type(method_id) is not str:
         raise TypeError('method_id must be a string')
-    resolved = _historical_method_id(method_id)
-    if resolved not in METHODS:
+    if method_id not in METHODS:
         raise ValueError(f'unknown benchmark method ID: {method_id!r}')
-    return resolved
+    return method_id
 
 
 def method_spec(method_id: str) -> Method:
@@ -67,3 +66,25 @@ def ordered_method_ids(method_ids: Iterable[str]) -> list[str]:
     """Return unique canonical IDs in the fixed public comparison order."""
     selected = {canonical_method_id(method_id) for method_id in method_ids}
     return [method_id for method_id in CANONICAL_METHOD_IDS if method_id in selected]
+
+
+def _copy_json(value: Any) -> Any:
+    if isinstance(value, Mapping):
+        return {key: _copy_json(child) for key, child in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_copy_json(child) for child in value]
+    return value
+
+
+def normalize_comparison(data: Mapping[str, Any]) -> dict[str, Any]:
+    """Copy a comparison and fill its display labels from the method registry."""
+    if not isinstance(data, Mapping):
+        raise TypeError('comparison JSON must be an object')
+    schema = data.get('schema')
+    if schema != COMPARISON_SCHEMA:
+        raise ValueError(f'expected {COMPARISON_SCHEMA}, got {schema!r}')
+    result = _copy_json(data)
+    design = result.get('design')
+    if isinstance(design, dict) and 'arm_labels' in design:
+        design['arm_labels'] = {key: method_name(key) for key in design['arm_labels']}
+    return result

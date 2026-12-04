@@ -15,12 +15,12 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import mean, median
 
-from ._history import normalize_comparison
 from .methods import (
     CANONICAL_METHOD_IDS,
     canonical_method_id,
     method_name,
     method_spec,
+    normalize_comparison,
 )
 
 ARMS = CANONICAL_METHOD_IDS[:6]

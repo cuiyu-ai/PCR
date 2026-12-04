@@ -1,4 +1,4 @@
-"""CPU-only known-answer, format and extraction checks; no CUDA initialization."""
+"""CPU-only known-answer, format and source checks; no CUDA initialization."""
 
 import ast
 import contextlib
@@ -133,15 +133,33 @@ class StandaloneBaselineCPU(unittest.TestCase):
             with self.assertRaises(ValueError):
                 load_raw_fixture(path)
 
-    def test_extracted_cuda_functions(self):
+    def test_packaged_source_fingerprints(self):
+        root = Path(__file__).resolve().parents[1]
+        manifest = json.loads((root / "provenance.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["schema"], "pcr-baseline-provenance-v2")
+        self.assertEqual(manifest["path_base"], "baselines/")
+        self.assertEqual(set(manifest["sources"]), {
+            "_ordered_recompute.py", "_factor_math.py",
+            "low_rank_corrected_bf16.py", "cuda/ordered_core.cu",
+        })
+        for relative, entry in manifest["sources"].items():
+            path = root / relative
+            self.assertTrue(path.resolve().is_relative_to(root))
+            data = path.read_bytes()
+            self.assertEqual(len(data), entry["bytes"])
+            self.assertEqual(hashlib.sha256(data).hexdigest(), entry["sha256"])
+            if path.suffix == ".py":
+                self.assertEqual(_code_ast_hash(ast.parse(data.decode("utf-8"))),
+                                 entry["code_ast_sha256"])
+
+    def test_cuda_function_fingerprints(self):
         root = Path(__file__).resolve().parents[1]
         manifest = json.loads((root / "provenance.json").read_text(encoding="utf-8"))
         text = (root / "cuda" / "ordered_core.cu").read_text(encoding="utf-8")
         count = 0
-        for entry in manifest["extracted_functions"]:
+        for entry in manifest["cuda_functions"]:
+            self.assertEqual(entry["source"], "cuda/ordered_core.cu")
             marker = entry["marker"]
-            if marker.startswith("def "):
-                continue
             start = text.index(marker)
             left, depth = text.index("{", start), 0
             for end in range(left, len(text)):
@@ -150,25 +168,22 @@ class StandaloneBaselineCPU(unittest.TestCase):
                     break
             self.assertEqual(hashlib.sha256(text[start:end + 1].encode()).hexdigest(),
                              entry["utf8_sha256"])
+            self.assertEqual(text.count("\n", 0, start) + 1, entry["line_start"])
+            self.assertEqual(text.count("\n", 0, end) + 1, entry["line_end"])
             count += 1
         self.assertEqual(count, 8)
 
-    def test_core_code_identity(self):
+    def test_ordered_core_executable_fingerprint(self):
         root = Path(__file__).resolve().parents[1]
         manifest = json.loads((root / "provenance.json").read_text(encoding="utf-8"))
-        entry = manifest["copy"]["_ordered_recompute.py"]
-        source = entry["source"]
-        self.assertEqual(entry["original_copy_sha256"], manifest["sources"][source]["sha256"])
+        entry = manifest["sources"]["_ordered_recompute.py"]
         self.assertEqual(hashlib.sha256((root / "_ordered_recompute.py").read_bytes()).hexdigest(),
-                         entry["release_sha256"])
+                         entry["sha256"])
         tree = ast.parse((root / "_ordered_recompute.py").read_text(encoding="utf-8"))
-        normalization = entry["class_name_normalization"]
-        self.assertEqual(normalization["release"], "OrderedRecompute")
         classes = [node for node in tree.body if isinstance(node, ast.ClassDef)
-                   and node.name == normalization["release"]]
+                   and node.name == "OrderedRecompute"]
         self.assertEqual(len(classes), 1)
-        classes[0].name = normalization["archive"]
-        self.assertEqual(_code_ast_hash(tree), entry["source_code_ast_sha256"])
+        self.assertEqual(_code_ast_hash(tree), entry["code_ast_sha256"])
 
     def test_factor_sampler_ast_identity(self):
         root = Path(__file__).resolve().parents[1]

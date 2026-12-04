@@ -6,7 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
-from ._history import normalize_comparison
+from .methods import normalize_comparison
 
 
 def _complete(path: Path) -> dict:

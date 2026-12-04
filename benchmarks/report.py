@@ -20,8 +20,13 @@ from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
-from ._history import normalize_comparison
-from .methods import CANONICAL_METHOD_IDS, canonical_method_id, method_name, method_spec
+from .methods import (
+    CANONICAL_METHOD_IDS,
+    canonical_method_id,
+    method_name,
+    method_spec,
+    normalize_comparison,
+)
 
 ARM_ORDER = CANONICAL_METHOD_IDS[:6]
 ARM_NUMBERS = {arm: method_spec(arm).number for arm in CANONICAL_METHOD_IDS}

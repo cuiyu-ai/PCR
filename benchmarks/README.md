@@ -27,7 +27,6 @@ python -m benchmarks.export results.json /path/to/tables-and-figure
 
 Optional CUDA activity profiling and Nsight diagnostics run separately from the benchmark timer.
 
-New comparison JSON uses schema `pcr-comparison-v2` and descriptive method IDs.
-The report, export and merge commands also read historical version-1 JSON without
-changing its measured files. `native_receipt_matches` counts receipts equal to
-the native result; it is distinct from the wrong-task and tampered-root controls.
+The comparison runner, report, export, and merge commands use the
+`pcr-comparison-v2` schema and descriptive method IDs. The
+`native_receipt_matches` field counts receipts equal to the native result.

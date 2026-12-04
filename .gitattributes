@@ -1,2 +1,5 @@
-# This extracted reference is verified byte for byte in the baseline tests.
+# Keep the line endings used by the baseline source fingerprints.
 baselines/_ordered_recompute.py text eol=lf
+baselines/_factor_math.py text eol=lf
+baselines/low_rank_corrected_bf16.py text eol=lf
+baselines/cuda/ordered_core.cu text eol=lf
