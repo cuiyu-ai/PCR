@@ -1,1 +1,70 @@
-# PCR
+# PCR — Prefill Computation Reuse
+
+PCR lets a read-only CUDA consumer reuse the packed BF16 QKV output that an LLM already computes during prefill. Attention and the consumer share one projection. The included consumer builds a BLAKE2s output commitment on a side stream and returns a task-bound receipt.
+
+## Architecture
+
+![PCR architecture showing one packed QKV projection shared by native inference and a read-only commitment consumer](docs/pcr-architecture.png)
+
+The commitment adds a hash pass and extends the lifetime of the shared QKV buffers. The producer performs the same matrix FMA work as native prefill. Verification compares the receipt with an independent replay under the same numeric profile. A fresh-work guarantee requires a separate protocol.
+
+## Benchmark results
+
+**Qwen2.5-0.5B-Instruct · NVIDIA GeForce MX570 · batch size 1 · all 24 layers.** At 2,048 tokens, PCR finishes in **385.12 ms**, or **4.05%** above Native BF16. PCR takes **13.3%** less time than Low-Rank Corrected BF16 + commitment and **39.2%** less than Perturb-and-Recompute FP32 + commitment. All six input cases match native QKV, KV cache, and last-token logits bit for bit under PCR.
+
+| Metric | 1. Native<br>BF16 | 2. Low-Rank<br>Corrected BF16 | 3. Perturb-and-<br>Recompute FP32 | **4. PCR** | 5. Low-Rank<br>Corrected BF16<br>+ commitment | 6. Perturb-and-<br>Recompute FP32<br>+ commitment |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Producer latency · ms** |  |  |  |  |  |  |
+| Full prefill · 128 tokens | 51.81 | 86.32 | 84.63 | **63.51** | 90.62 | 94.39 |
+| Full prefill · 512 tokens | 101.73 | 129.70 | 163.74 | **112.80** | 134.50 | 161.91 |
+| Full prefill · 2,048 tokens | 370.12 | 429.28 | 615.25 | **385.12** | 443.99 | 633.66 |
+| Layer-0 QKV · 128 tokens | 0.21 | 1.03 | 1.69 | **0.88** | 1.70 | 2.18 |
+| Layer-0 QKV · 512 tokens | 0.51 | 1.74 | 3.39 | **1.12** | 2.36 | 4.07 |
+| Layer-0 QKV · 2,048 tokens | 0.93 | 3.69 | 10.25 | **2.38** | 5.13 | 11.90 |
+| Full prefill, fresh factors · 128 tokens | 75.85 | 688.22 | 791.26 | **85.58** | 742.23 | 766.32 |
+| Full prefill, fresh factors · 512 tokens | 112.56 | 933.04 | 1,015.68 | **105.91** | 902.14 | 989.50 |
+| Full prefill, fresh factors · 2,048 tokens | 372.06 | 1,996.81 | 1,981.36 | **383.74** | 2,164.07 | 2,151.89 |
+| **Sustained throughput · input tokens/s** |  |  |  |  |  |  |
+| 128 tokens | 3,040 | 2,024 | 1,246 | **2,888** | 1,415 | 1,523 |
+| 512 tokens | 5,226 | 3,467 | 3,084 | **4,120** | 3,892 | 3,028 |
+| 2,048 tokens | 4,540 | 3,161 | 3,091 | **4,596** | 3,028 | 2,632 |
+| **QKV work and GPU resources · 2,048 tokens** |  |  |  |  |  |  |
+| Full-size QKV products | 24 | 24 | 48 | **24** | 24 | 48 |
+| Matrix FMA terms · billion | 50.73 | 51.74 | 101.74 | **50.73** | 51.74 | 101.74 |
+| Added matrix FMA terms · billion | 0.00 | 1.00 | 51.01 | **0.00** | 1.00 | 51.01 |
+| Retained method storage · MiB | 0.00 | 1.83 | 32.70 | **3.38** | 5.20 | 36.08 |
+| Torch peak allocation increase · MiB | 110.64 | 110.58 | 105.58 | **179.20** | 198.58 | 105.58 |
+| GPU board energy · J/prefill | 7.78 | 9.59 | 12.71 | **7.56** | 10.40 | 14.22 |
+| Receipt payload · bytes | 0 | 0 | 0 | **1,536** | 1,536 | 1,536 |
+| **Numerics and verification · 2,048 tokens** |  |  |  |  |  |  |
+| QKV BF16 word mismatch · % | 0.00 | 76.70 | 73.34 | **0.00** | 76.70 | 73.34 |
+| KV cache BF16 word mismatch · % | 0.00 | 77.45 | 73.55 | **0.00** | 77.45 | 73.55 |
+| Last-token logits BF16 word mismatch · % | 0.00 | 89.50 | 89.39 | **0.00** | 89.50 | 89.39 |
+| Independent receipt verification · s | — | — | — | **4.82** | 5.31 | 6.01 |
+
+![Benchmark overview with full-prefill latency at 128, 512, and 2,048 tokens, plus QKV arithmetic, sustained throughput, retained storage and GPU energy at 2,048 tokens](benchmarks/results/benchmark-overview.png)
+
+Latency averages the medians of two input windows, with nine trials for prepared inputs and three for fresh factors. Fresh rows include factor generation for methods that use it. Producer timing includes receipt collection. Resource and throughput medians use three trials on the first window. FMA counts cover QKV arithmetic. Retained storage covers method-owned factors and scratch. The Torch peak measures runtime allocation growth above the shared warm state. Each layer's receipt payload contains a 32-byte Merkle root and a 32-byte task tag. Mismatch rates are relative to Native BF16, pool both windows, and include changes propagated across layers. Verification time is the mean total time for independent replay, output transfer, and CPU receipt checks across the two windows.
+
+Low-Rank Corrected BF16 multiplies BF16-encoded operands and corrects the FP32 result. Perturb-and-Recompute FP32 runs two ordered FP32 products and returns the clean result in BF16.
+
+## Quick start
+
+Use Python 3.10+, CUDA-enabled PyTorch, and a local BF16 Qwen2 checkpoint.
+
+```sh
+python -m pip install -e '.[cuda12]'
+python -m examples.qwen_prefill \
+  --checkpoint /path/to/Qwen2.5-0.5B-Instruct \
+  --tokens 128 --verify-roots
+```
+
+
+
+## References
+
+- Ilan Komargodski and Omri Weinstein (2025). Low-rank encoding and correction used by the numerical baseline. [Proofs of Useful Work from Arbitrary Matrix Multiplication](https://arxiv.org/abs/2504.09971v4)
+- Markku-Juhani O. Saarinen and Jean-Philippe Aumasson (2015). BLAKE2s specification for the commitment implementation. [RFC 7693](https://www.rfc-editor.org/rfc/rfc7693)
+- Qwen Team (2024). Technical report for the benchmark model family. [Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115)
+- DeepSeek-AI. Design reference for stream dependencies and buffer lifetimes. [DeepInfer](https://github.com/deepseek-ai/DeepInfer)
+- Guoxia Wang et al. (ICLR 2025). Related work on attention kernels. The software also provides an example of deriving auxiliary outputs from existing intermediates. [FlashMask paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/44c624d8f4e802453ad12593b2aa8e38-Abstract-Conference.html) · [FlashMask source](https://github.com/PaddlePaddle/FlashMask)

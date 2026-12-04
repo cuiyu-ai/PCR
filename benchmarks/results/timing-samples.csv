@@ -1,0 +1,1189 @@
+context_tokens,window,batch_size,scope,method_id,method_name,trial,latency_ms
+128,0,1,projection,native_bf16,Native BF16,1,0.1609
+128,0,1,projection,native_bf16,Native BF16,2,0.1372
+128,0,1,projection,native_bf16,Native BF16,3,0.1877
+128,0,1,projection,native_bf16,Native BF16,4,0.21
+128,0,1,projection,native_bf16,Native BF16,5,0.1759
+128,0,1,projection,native_bf16,Native BF16,6,0.1691
+128,0,1,projection,native_bf16,Native BF16,7,0.1446
+128,0,1,projection,native_bf16,Native BF16,8,0.1803
+128,0,1,projection,native_bf16,Native BF16,9,0.174
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,0.8833
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,0.8786
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,0.9671
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,1.0957
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,0.9081
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,0.9157
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,0.8737
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,0.9234
+128,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,0.9312
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,0.9951
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,0.958
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1.7972
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,1.3695
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,1.3194
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,1.3756
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,1.3589
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,1.3935
+128,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,1.5417
+128,0,1,projection,pcr,PCR,1,0.4664
+128,0,1,projection,pcr,PCR,2,1.5436
+128,0,1,projection,pcr,PCR,3,0.7369
+128,0,1,projection,pcr,PCR,4,0.7389
+128,0,1,projection,pcr,PCR,5,0.6901
+128,0,1,projection,pcr,PCR,6,0.6905
+128,0,1,projection,pcr,PCR,7,0.7575
+128,0,1,projection,pcr,PCR,8,0.7374
+128,0,1,projection,pcr,PCR,9,0.7766
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1.2151
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1.1546
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1.4705
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,1.5001
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,1.3344
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,1.3874
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,1.4608
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,1.4033
+128,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,1.5041
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1.2689
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,2.0493
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1.7099
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,1.6943
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,1.7534
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,1.7245
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,1.4715
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,1.6597
+128,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,1.7148
+128,0,1,prefill_layer0,native_bf16,Native BF16,1,34.6512
+128,0,1,prefill_layer0,native_bf16,Native BF16,2,34.1501
+128,0,1,prefill_layer0,native_bf16,Native BF16,3,44.968
+128,0,1,prefill_layer0,native_bf16,Native BF16,4,31.3111
+128,0,1,prefill_layer0,native_bf16,Native BF16,5,31.1032
+128,0,1,prefill_layer0,native_bf16,Native BF16,6,32.0824
+128,0,1,prefill_layer0,native_bf16,Native BF16,7,34.5945
+128,0,1,prefill_layer0,native_bf16,Native BF16,8,31.6193
+128,0,1,prefill_layer0,native_bf16,Native BF16,9,45.7603
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,29.181
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,28.2336
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,30.6981
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,30.5053
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,46.3546
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,31.4037
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,37.1983
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,40.3183
+128,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,37.1054
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,28.008
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,54.1704
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,32.4203
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,45.9122
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,32.227
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,33.1623
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,33.4618
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,48.2747
+128,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,41.0638
+128,0,1,prefill_layer0,pcr,PCR,1,29.2431
+128,0,1,prefill_layer0,pcr,PCR,2,27.6519
+128,0,1,prefill_layer0,pcr,PCR,3,27.9885
+128,0,1,prefill_layer0,pcr,PCR,4,44.4186
+128,0,1,prefill_layer0,pcr,PCR,5,43.0973
+128,0,1,prefill_layer0,pcr,PCR,6,34.7535
+128,0,1,prefill_layer0,pcr,PCR,7,31.0822
+128,0,1,prefill_layer0,pcr,PCR,8,48.4407
+128,0,1,prefill_layer0,pcr,PCR,9,41.7357
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,34.4033
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,42.243
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,31.8979
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,48.8442
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,32.1569
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,37.8099
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,32.173
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,44.3522
+128,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,33.8182
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,35.1397
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,32.4146
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,29.8415
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,30.8935
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,32.2342
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,41.1715
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,34.4015
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,49.4999
+128,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,36.7532
+128,0,1,prefill_all,native_bf16,Native BF16,1,34.2953
+128,0,1,prefill_all,native_bf16,Native BF16,2,44.4453
+128,0,1,prefill_all,native_bf16,Native BF16,3,36.1369
+128,0,1,prefill_all,native_bf16,Native BF16,4,47.9393
+128,0,1,prefill_all,native_bf16,Native BF16,5,45.1173
+128,0,1,prefill_all,native_bf16,Native BF16,6,42.25
+128,0,1,prefill_all,native_bf16,Native BF16,7,42.7929
+128,0,1,prefill_all,native_bf16,Native BF16,8,42.5158
+128,0,1,prefill_all,native_bf16,Native BF16,9,43.981
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,66.6863
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,75.8264
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,67.6132
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,62.9441
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,58.5108
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,56.6244
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,79.6163
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,82.1237
+128,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,64.3397
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,60.2962
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,113.6405
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,76.2183
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,72.4665
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,80.5872
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,66.4417
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,66.1291
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,70.3038
+128,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,78.3587
+128,0,1,prefill_all,pcr,PCR,1,51.0976
+128,0,1,prefill_all,pcr,PCR,2,56.1858
+128,0,1,prefill_all,pcr,PCR,3,55.2819
+128,0,1,prefill_all,pcr,PCR,4,62.4515
+128,0,1,prefill_all,pcr,PCR,5,51.6409
+128,0,1,prefill_all,pcr,PCR,6,38.9846
+128,0,1,prefill_all,pcr,PCR,7,52.5209
+128,0,1,prefill_all,pcr,PCR,8,85.1451
+128,0,1,prefill_all,pcr,PCR,9,60.8186
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,59.9131
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,94.2925
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,72.8958
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,62.3536
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,77.5489
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,72.3509
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,87.1853
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,78.8242
+128,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,82.9267
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,60.1442
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,112.1496
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,86.0328
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,81.0002
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,85.5594
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,73.2851
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,80.7801
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,78.6727
+128,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,88.0257
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),1,70.3814
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),2,64.8044
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),3,59.7128
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),4,56.1253
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),5,78.6166
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),6,69.8272
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),7,55.7043
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),8,56.3741
+128,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),9,63.4894
+128,0,1,prefill_all_batch1,pcr,PCR,1,52.6275
+128,0,1,prefill_all_batch1,pcr,PCR,2,50.1484
+128,0,1,prefill_all_batch1,pcr,PCR,3,50.8647
+128,0,1,prefill_all_batch1,pcr,PCR,4,76.6198
+128,0,1,prefill_all_batch1,pcr,PCR,5,39.6962
+128,0,1,prefill_all_batch1,pcr,PCR,6,59.9061
+128,0,1,prefill_all_batch1,pcr,PCR,7,56.5657
+128,0,1,prefill_all_batch1,pcr,PCR,8,48.1489
+128,0,1,prefill_all_batch1,pcr,PCR,9,47.8902
+128,0,1,fresh_prefill_all,native_bf16,Native BF16,1,103.7995
+128,0,1,fresh_prefill_all,native_bf16,Native BF16,2,71.8461
+128,0,1,fresh_prefill_all,native_bf16,Native BF16,3,129.1753
+128,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,782.4811
+128,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,749.7896
+128,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,955.7194
+128,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,876.5376
+128,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,846.6036
+128,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1172.2099
+128,0,1,fresh_prefill_all,pcr,PCR,1,113.4855
+128,0,1,fresh_prefill_all,pcr,PCR,2,114.9687
+128,0,1,fresh_prefill_all,pcr,PCR,3,163.7684
+128,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,849.3878
+128,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,834.1253
+128,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,974.6856
+128,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,830.3113
+128,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,841.168
+128,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1040.7111
+512,0,1,projection,native_bf16,Native BF16,1,0.5905
+512,0,1,projection,native_bf16,Native BF16,2,0.7974
+512,0,1,projection,native_bf16,Native BF16,3,0.7472
+512,0,1,projection,native_bf16,Native BF16,4,0.538
+512,0,1,projection,native_bf16,Native BF16,5,0.6714
+512,0,1,projection,native_bf16,Native BF16,6,1.0652
+512,0,1,projection,native_bf16,Native BF16,7,0.3821
+512,0,1,projection,native_bf16,Native BF16,8,0.6353
+512,0,1,projection,native_bf16,Native BF16,9,0.9183
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1.9888
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1.8813
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,2.3409
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,3.4055
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,2.0021
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,1.79
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,1.9126
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,1.6741
+512,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,1.9715
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,3.5651
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,5.0167
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,3.1101
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,3.7294
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,6.5992
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,3.7024
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,3.672
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,3.7915
+512,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,3.8634
+512,0,1,projection,pcr,PCR,1,1.3942
+512,0,1,projection,pcr,PCR,2,1.8531
+512,0,1,projection,pcr,PCR,3,0.9826
+512,0,1,projection,pcr,PCR,4,1.8918
+512,0,1,projection,pcr,PCR,5,1.4171
+512,0,1,projection,pcr,PCR,6,1.0639
+512,0,1,projection,pcr,PCR,7,1.3995
+512,0,1,projection,pcr,PCR,8,1.0869
+512,0,1,projection,pcr,PCR,9,3.5153
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,3.7728
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,2.2958
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,2.4722
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,2.7126
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,4.5742
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,4.9037
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,2.3929
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,2.4705
+512,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,5.7576
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,4.8749
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,4.4854
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,4.3559
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,4.1668
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,5.1343
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,8.5388
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,4.4528
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,4.4421
+512,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,4.5822
+512,0,1,prefill_layer0,native_bf16,Native BF16,1,97.0945
+512,0,1,prefill_layer0,native_bf16,Native BF16,2,97.0472
+512,0,1,prefill_layer0,native_bf16,Native BF16,3,96.7093
+512,0,1,prefill_layer0,native_bf16,Native BF16,4,97.3795
+512,0,1,prefill_layer0,native_bf16,Native BF16,5,97.9333
+512,0,1,prefill_layer0,native_bf16,Native BF16,6,99.2876
+512,0,1,prefill_layer0,native_bf16,Native BF16,7,97.2198
+512,0,1,prefill_layer0,native_bf16,Native BF16,8,99.2329
+512,0,1,prefill_layer0,native_bf16,Native BF16,9,97.183
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,99.2847
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,99.2614
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,98.2085
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,97.6699
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,99.2815
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,116.1368
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,108.2643
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,98.6498
+512,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,110.4037
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,101.4081
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,99.715
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,99.0705
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,100.6869
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,132.2609
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,102.0283
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,100.9765
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,106.5648
+512,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,100.2453
+512,0,1,prefill_layer0,pcr,PCR,1,100.8536
+512,0,1,prefill_layer0,pcr,PCR,2,97.6459
+512,0,1,prefill_layer0,pcr,PCR,3,98.2645
+512,0,1,prefill_layer0,pcr,PCR,4,97.5985
+512,0,1,prefill_layer0,pcr,PCR,5,97.6059
+512,0,1,prefill_layer0,pcr,PCR,6,116.4241
+512,0,1,prefill_layer0,pcr,PCR,7,99.6981
+512,0,1,prefill_layer0,pcr,PCR,8,98.0609
+512,0,1,prefill_layer0,pcr,PCR,9,99.2293
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,100.9849
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,100.0224
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,99.0916
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,97.9098
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,101.7961
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,125.7122
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,98.9411
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,100.7071
+512,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,99.9884
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,100.3384
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,101.1625
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,99.8087
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,99.8586
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,99.4777
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,111.8726
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,104.1578
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,100.345
+512,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,100.6436
+512,0,1,prefill_all,native_bf16,Native BF16,1,114.2104
+512,0,1,prefill_all,native_bf16,Native BF16,2,110.0582
+512,0,1,prefill_all,native_bf16,Native BF16,3,96.9336
+512,0,1,prefill_all,native_bf16,Native BF16,4,100.7353
+512,0,1,prefill_all,native_bf16,Native BF16,5,112.1538
+512,0,1,prefill_all,native_bf16,Native BF16,6,98.7363
+512,0,1,prefill_all,native_bf16,Native BF16,7,98.0308
+512,0,1,prefill_all,native_bf16,Native BF16,8,115.9504
+512,0,1,prefill_all,native_bf16,Native BF16,9,103.8891
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,157.781
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,124.452
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,126.0226
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,125.0152
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,133.161
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,128.1561
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,237.9849
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,145.8418
+512,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,137.1898
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,157.3606
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,180.7232
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,156.6787
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,202.1522
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,157.7441
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,170.5148
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,169.5988
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,195.3751
+512,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,162.0221
+512,0,1,prefill_all,pcr,PCR,1,108.3073
+512,0,1,prefill_all,pcr,PCR,2,101.4688
+512,0,1,prefill_all,pcr,PCR,3,135.9968
+512,0,1,prefill_all,pcr,PCR,4,160.522
+512,0,1,prefill_all,pcr,PCR,5,122.1635
+512,0,1,prefill_all,pcr,PCR,6,122.8457
+512,0,1,prefill_all,pcr,PCR,7,104.6732
+512,0,1,prefill_all,pcr,PCR,8,137.9771
+512,0,1,prefill_all,pcr,PCR,9,102.9895
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,131.1811
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,140.5831
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,149.0301
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,138.1017
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,193.4892
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,135.5509
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,130.7936
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,184.6838
+512,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,136.2477
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,159.5826
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,161.0848
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,161.4063
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,162.3438
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,166.6323
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,161.437
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,164.7053
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,178.3234
+512,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,211.4618
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),1,125.3757
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),2,131.6559
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),3,172.3026
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),4,107.2589
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),5,145.1182
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),6,110.3762
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),7,120.2522
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),8,138.9182
+512,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),9,192.9607
+512,0,1,prefill_all_batch1,pcr,PCR,1,103.0246
+512,0,1,prefill_all_batch1,pcr,PCR,2,110.6753
+512,0,1,prefill_all_batch1,pcr,PCR,3,128.9892
+512,0,1,prefill_all_batch1,pcr,PCR,4,104.5078
+512,0,1,prefill_all_batch1,pcr,PCR,5,116.3701
+512,0,1,prefill_all_batch1,pcr,PCR,6,133.1661
+512,0,1,prefill_all_batch1,pcr,PCR,7,105.0008
+512,0,1,prefill_all_batch1,pcr,PCR,8,101.0265
+512,0,1,prefill_all_batch1,pcr,PCR,9,122.371
+512,0,1,fresh_prefill_all,native_bf16,Native BF16,1,121.0313
+512,0,1,fresh_prefill_all,native_bf16,Native BF16,2,205.9407
+512,0,1,fresh_prefill_all,native_bf16,Native BF16,3,124.2064
+512,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,982.0581
+512,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1255.8886
+512,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,745.2715
+512,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1180.4066
+512,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1134.8679
+512,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1197.6093
+512,0,1,fresh_prefill_all,pcr,PCR,1,128.887
+512,0,1,fresh_prefill_all,pcr,PCR,2,106.3392
+512,0,1,fresh_prefill_all,pcr,PCR,3,102.5093
+512,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,940.2649
+512,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,939.3609
+512,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1166.2949
+512,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1083.2749
+512,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1083.4654
+512,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,962.4824
+2048,0,1,projection,native_bf16,Native BF16,1,1.1111
+2048,0,1,projection,native_bf16,Native BF16,2,1.1162
+2048,0,1,projection,native_bf16,Native BF16,3,1.4583
+2048,0,1,projection,native_bf16,Native BF16,4,0.827
+2048,0,1,projection,native_bf16,Native BF16,5,0.9316
+2048,0,1,projection,native_bf16,Native BF16,6,0.8344
+2048,0,1,projection,native_bf16,Native BF16,7,0.8459
+2048,0,1,projection,native_bf16,Native BF16,8,0.8504
+2048,0,1,projection,native_bf16,Native BF16,9,0.9237
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,3.9125
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,3.9114
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,7.4132
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,3.2991
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,3.8787
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,3.2779
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,8.8234
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,3.264
+2048,0,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,3.4276
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,12.2715
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,10.5222
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,10.7304
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,10.0084
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,9.9803
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,9.9647
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,9.9987
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,9.8823
+2048,0,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,14.5271
+2048,0,1,projection,pcr,PCR,1,2.1562
+2048,0,1,projection,pcr,PCR,2,2.5425
+2048,0,1,projection,pcr,PCR,3,4.7578
+2048,0,1,projection,pcr,PCR,4,2.223
+2048,0,1,projection,pcr,PCR,5,2.0719
+2048,0,1,projection,pcr,PCR,6,2.0276
+2048,0,1,projection,pcr,PCR,7,1.9765
+2048,0,1,projection,pcr,PCR,8,2.176
+2048,0,1,projection,pcr,PCR,9,2.1341
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,5.2419
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,5.2258
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,8.2273
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,4.572
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,4.4364
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,4.8667
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,4.649
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,5.658
+2048,0,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,5.1387
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,12.7716
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,11.7953
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,11.8683
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,11.5874
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,11.6571
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,11.3242
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,12.588
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,11.1801
+2048,0,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,11.3919
+2048,0,1,prefill_layer0,native_bf16,Native BF16,1,369.324
+2048,0,1,prefill_layer0,native_bf16,Native BF16,2,369.4589
+2048,0,1,prefill_layer0,native_bf16,Native BF16,3,372.2562
+2048,0,1,prefill_layer0,native_bf16,Native BF16,4,369.0549
+2048,0,1,prefill_layer0,native_bf16,Native BF16,5,369.3882
+2048,0,1,prefill_layer0,native_bf16,Native BF16,6,369.079
+2048,0,1,prefill_layer0,native_bf16,Native BF16,7,369.2228
+2048,0,1,prefill_layer0,native_bf16,Native BF16,8,374.126
+2048,0,1,prefill_layer0,native_bf16,Native BF16,9,371.3068
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,374.1914
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,372.2156
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,376.4606
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,377.3307
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,372.3773
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,372.117
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,372.5182
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,381.0469
+2048,0,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,380.1438
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,381.7842
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,377.5485
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,377.3931
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,380.3723
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,377.3201
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,378.0921
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,377.7517
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,383.4731
+2048,0,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,382.4924
+2048,0,1,prefill_layer0,pcr,PCR,1,370.8556
+2048,0,1,prefill_layer0,pcr,PCR,2,369.7615
+2048,0,1,prefill_layer0,pcr,PCR,3,373.498
+2048,0,1,prefill_layer0,pcr,PCR,4,373.6389
+2048,0,1,prefill_layer0,pcr,PCR,5,369.9986
+2048,0,1,prefill_layer0,pcr,PCR,6,370.0461
+2048,0,1,prefill_layer0,pcr,PCR,7,377.2204
+2048,0,1,prefill_layer0,pcr,PCR,8,373.8421
+2048,0,1,prefill_layer0,pcr,PCR,9,370.2254
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,373.0961
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,371.793
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,373.1242
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,372.9831
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,372.305
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,372.2119
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,372.841
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,383.8228
+2048,0,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,380.766
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,380.5547
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,378.8292
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,380.4729
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,379.9116
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,379.6546
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,378.4794
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,380.9136
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,379.9309
+2048,0,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,384.4974
+2048,0,1,prefill_all,native_bf16,Native BF16,1,368.8621
+2048,0,1,prefill_all,native_bf16,Native BF16,2,369.0771
+2048,0,1,prefill_all,native_bf16,Native BF16,3,369.4619
+2048,0,1,prefill_all,native_bf16,Native BF16,4,369.1567
+2048,0,1,prefill_all,native_bf16,Native BF16,5,369.2034
+2048,0,1,prefill_all,native_bf16,Native BF16,6,369.137
+2048,0,1,prefill_all,native_bf16,Native BF16,7,370.7494
+2048,0,1,prefill_all,native_bf16,Native BF16,8,369.1574
+2048,0,1,prefill_all,native_bf16,Native BF16,9,371.8783
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,428.2413
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,428.4606
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,428.6403
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,429.0379
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,430.1726
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,429.2404
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,428.571
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,427.7273
+2048,0,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,430.7228
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,573.661
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,572.4789
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,572.8419
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,603.8338
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,603.0247
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,635.9763
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,605.8552
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,611.546
+2048,0,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,609.6768
+2048,0,1,prefill_all,pcr,PCR,1,384.3869
+2048,0,1,prefill_all,pcr,PCR,2,383.931
+2048,0,1,prefill_all,pcr,PCR,3,384.0612
+2048,0,1,prefill_all,pcr,PCR,4,384.5903
+2048,0,1,prefill_all,pcr,PCR,5,384.6821
+2048,0,1,prefill_all,pcr,PCR,6,384.1528
+2048,0,1,prefill_all,pcr,PCR,7,387.8086
+2048,0,1,prefill_all,pcr,PCR,8,384.9718
+2048,0,1,prefill_all,pcr,PCR,9,384.5277
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,442.4459
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,442.7398
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,442.5664
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,455.3079
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,443.6768
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,443.4791
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,443.0413
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,444.9951
+2048,0,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,442.2795
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,591.264
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,586.8519
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,587.0243
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,621.8628
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,619.8817
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,654.3581
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,623.9902
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,624.151
+2048,0,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,628.4876
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),1,389.4702
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),2,390.1906
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),3,462.3039
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),4,416.6034
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),5,395.3807
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),6,399.8358
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),7,393.5865
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),8,390.104
+2048,0,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),9,389.935
+2048,0,1,prefill_all_batch1,pcr,PCR,1,386.363
+2048,0,1,prefill_all_batch1,pcr,PCR,2,384.4074
+2048,0,1,prefill_all_batch1,pcr,PCR,3,386.3461
+2048,0,1,prefill_all_batch1,pcr,PCR,4,390.8745
+2048,0,1,prefill_all_batch1,pcr,PCR,5,391.4761
+2048,0,1,prefill_all_batch1,pcr,PCR,6,387.8868
+2048,0,1,prefill_all_batch1,pcr,PCR,7,388.8776
+2048,0,1,prefill_all_batch1,pcr,PCR,8,386.543
+2048,0,1,prefill_all_batch1,pcr,PCR,9,384.9729
+2048,0,1,fresh_prefill_all,native_bf16,Native BF16,1,368.7175
+2048,0,1,fresh_prefill_all,native_bf16,Native BF16,2,372.9588
+2048,0,1,fresh_prefill_all,native_bf16,Native BF16,3,369.3208
+2048,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1867.9269
+2048,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1915.2203
+2048,0,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1591.3797
+2048,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1759.5179
+2048,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1695.9239
+2048,0,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1674.0087
+2048,0,1,fresh_prefill_all,pcr,PCR,1,383.5301
+2048,0,1,fresh_prefill_all,pcr,PCR,2,384.6276
+2048,0,1,fresh_prefill_all,pcr,PCR,3,383.402
+2048,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1597.3933
+2048,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1690.4822
+2048,0,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1532.947
+2048,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1753.0925
+2048,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1860.441
+2048,0,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1708.6198
+128,1,1,projection,native_bf16,Native BF16,1,0.2345
+128,1,1,projection,native_bf16,Native BF16,2,0.2529
+128,1,1,projection,native_bf16,Native BF16,3,0.2398
+128,1,1,projection,native_bf16,Native BF16,4,0.3176
+128,1,1,projection,native_bf16,Native BF16,5,0.3618
+128,1,1,projection,native_bf16,Native BF16,6,0.2726
+128,1,1,projection,native_bf16,Native BF16,7,0.2997
+128,1,1,projection,native_bf16,Native BF16,8,0.2305
+128,1,1,projection,native_bf16,Native BF16,9,0.2433
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1.1407
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1.1113
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1.1305
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,1.1344
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,1.9762
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,5.9583
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,2.0317
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,1.1408
+128,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,1.2936
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,3.8858
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1.9339
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1.9169
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,2.0075
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,1.4202
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,2.2159
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,2.8199
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,2.0791
+128,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,1.9647
+128,1,1,projection,pcr,PCR,1,0.9925
+128,1,1,projection,pcr,PCR,2,0.924
+128,1,1,projection,pcr,PCR,3,0.9396
+128,1,1,projection,pcr,PCR,4,3.8948
+128,1,1,projection,pcr,PCR,5,0.7847
+128,1,1,projection,pcr,PCR,6,5.5168
+128,1,1,projection,pcr,PCR,7,1.759
+128,1,1,projection,pcr,PCR,8,1.0265
+128,1,1,projection,pcr,PCR,9,1.0199
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1.9889
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1.8356
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1.8788
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,1.5403
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,8.8037
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,12.0362
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,1.8705
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,2.0523
+128,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,2.4205
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,2.6445
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,2.4424
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,2.3338
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,12.2989
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,8.775
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,3.7193
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,5.2824
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,2.1886
+128,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,2.528
+128,1,1,prefill_layer0,native_bf16,Native BF16,1,95.7038
+128,1,1,prefill_layer0,native_bf16,Native BF16,2,69.5865
+128,1,1,prefill_layer0,native_bf16,Native BF16,3,87.6815
+128,1,1,prefill_layer0,native_bf16,Native BF16,4,95.5254
+128,1,1,prefill_layer0,native_bf16,Native BF16,5,107.9114
+128,1,1,prefill_layer0,native_bf16,Native BF16,6,60.6057
+128,1,1,prefill_layer0,native_bf16,Native BF16,7,111.5196
+128,1,1,prefill_layer0,native_bf16,Native BF16,8,43.1996
+128,1,1,prefill_layer0,native_bf16,Native BF16,9,56.7125
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,55.6962
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,68.4647
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,71.5485
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,72.9735
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,68.1795
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,134.3556
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,90.1287
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,53.5358
+128,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,49.1171
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,83.5585
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,75.5355
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,92.6806
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,58.9139
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,75.1004
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,90.6615
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,125.6849
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,54.0763
+128,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,61.1332
+128,1,1,prefill_layer0,pcr,PCR,1,56.8051
+128,1,1,prefill_layer0,pcr,PCR,2,102.8168
+128,1,1,prefill_layer0,pcr,PCR,3,114.1695
+128,1,1,prefill_layer0,pcr,PCR,4,79.6124
+128,1,1,prefill_layer0,pcr,PCR,5,67.3642
+128,1,1,prefill_layer0,pcr,PCR,6,97.1795
+128,1,1,prefill_layer0,pcr,PCR,7,95.2345
+128,1,1,prefill_layer0,pcr,PCR,8,85.4783
+128,1,1,prefill_layer0,pcr,PCR,9,57.5258
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,45.521
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,89.3573
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,78.6109
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,51.392
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,93.2098
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,122.4749
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,64.082
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,59.3088
+128,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,65.7448
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,47.9464
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,65.9048
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,70.1601
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,161.2829
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,70.2782
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,123.5426
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,64.1532
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,53.304
+128,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,53.4848
+128,1,1,prefill_all,native_bf16,Native BF16,1,38.5948
+128,1,1,prefill_all,native_bf16,Native BF16,2,37.5305
+128,1,1,prefill_all,native_bf16,Native BF16,3,85.5089
+128,1,1,prefill_all,native_bf16,Native BF16,4,114.3907
+128,1,1,prefill_all,native_bf16,Native BF16,5,51.8772
+128,1,1,prefill_all,native_bf16,Native BF16,6,60.8363
+128,1,1,prefill_all,native_bf16,Native BF16,7,53.9757
+128,1,1,prefill_all,native_bf16,Native BF16,8,90.5815
+128,1,1,prefill_all,native_bf16,Native BF16,9,89.4393
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,86.6962
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,83.3745
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,105.9573
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,160.4721
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,191.0296
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,88.7351
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,74.2919
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,107.4166
+128,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,108.1998
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,88.6187
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,67.9188
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,105.4503
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,120.774
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,96.7867
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,93.8184
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,93.8372
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,114.925
+128,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,120.0525
+128,1,1,prefill_all,pcr,PCR,1,52.4876
+128,1,1,prefill_all,pcr,PCR,2,43.4651
+128,1,1,prefill_all,pcr,PCR,3,71.7426
+128,1,1,prefill_all,pcr,PCR,4,92.4863
+128,1,1,prefill_all,pcr,PCR,5,74.7689
+128,1,1,prefill_all,pcr,PCR,6,78.6329
+128,1,1,prefill_all,pcr,PCR,7,63.7065
+128,1,1,prefill_all,pcr,PCR,8,103.6554
+128,1,1,prefill_all,pcr,PCR,9,65.3946
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,194.2963
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,82.3595
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,65.5838
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,114.4543
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,94.6069
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,92.154
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,103.6839
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,118.1498
+128,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,128.0194
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,76.5662
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,79.1479
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,95.2801
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,128.397
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,115.8172
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,113.1686
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,92.8029
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,107.7832
+128,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,143.4325
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),1,91.7515
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),2,104.682
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),3,98.2477
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),4,92.9388
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),5,93.2078
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),6,74.4992
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),7,91.2643
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),8,93.6363
+128,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),9,85.8183
+128,1,1,prefill_all_batch1,pcr,PCR,1,75.9473
+128,1,1,prefill_all_batch1,pcr,PCR,2,65.4178
+128,1,1,prefill_all_batch1,pcr,PCR,3,79.8237
+128,1,1,prefill_all_batch1,pcr,PCR,4,79.1053
+128,1,1,prefill_all_batch1,pcr,PCR,5,83.9297
+128,1,1,prefill_all_batch1,pcr,PCR,6,100.397
+128,1,1,prefill_all_batch1,pcr,PCR,7,74.8572
+128,1,1,prefill_all_batch1,pcr,PCR,8,67.1421
+128,1,1,prefill_all_batch1,pcr,PCR,9,64.1761
+128,1,1,fresh_prefill_all,native_bf16,Native BF16,1,47.907
+128,1,1,fresh_prefill_all,native_bf16,Native BF16,2,60.112
+128,1,1,fresh_prefill_all,native_bf16,Native BF16,3,40.2325
+128,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,689.3663
+128,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,568.2482
+128,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,593.9496
+128,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,705.9827
+128,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,708.1117
+128,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,687.7456
+128,1,1,fresh_prefill_all,pcr,PCR,1,93.5203
+128,1,1,fresh_prefill_all,pcr,PCR,2,56.1883
+128,1,1,fresh_prefill_all,pcr,PCR,3,51.8284
+128,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,641.0695
+128,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,635.0755
+128,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,611.222
+128,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,728.4451
+128,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,691.4761
+128,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,588.4391
+512,1,1,projection,native_bf16,Native BF16,1,0.3572
+512,1,1,projection,native_bf16,Native BF16,2,0.396
+512,1,1,projection,native_bf16,Native BF16,3,0.4011
+512,1,1,projection,native_bf16,Native BF16,4,0.3699
+512,1,1,projection,native_bf16,Native BF16,5,0.3532
+512,1,1,projection,native_bf16,Native BF16,6,0.2875
+512,1,1,projection,native_bf16,Native BF16,7,0.3045
+512,1,1,projection,native_bf16,Native BF16,8,0.3068
+512,1,1,projection,native_bf16,Native BF16,9,0.4595
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1.4569
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1.5862
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1.516
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,1.6311
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,1.5729
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,1.4458
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,1.4522
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,1.5786
+512,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,1.4695
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,3.1934
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,3.2784
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,3.7377
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,3.0479
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,2.9827
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,2.8271
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,2.9202
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,2.9287
+512,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,3.4565
+512,1,1,projection,pcr,PCR,1,0.9578
+512,1,1,projection,pcr,PCR,2,0.9188
+512,1,1,projection,pcr,PCR,3,1.3322
+512,1,1,projection,pcr,PCR,4,0.7831
+512,1,1,projection,pcr,PCR,5,0.8498
+512,1,1,projection,pcr,PCR,6,0.7368
+512,1,1,projection,pcr,PCR,7,0.8048
+512,1,1,projection,pcr,PCR,8,0.7783
+512,1,1,projection,pcr,PCR,9,1.2676
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1.9577
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,2.03
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1.9986
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,2.0218
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,2.599
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,1.9056
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,1.9904
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,1.9178
+512,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,2.1329
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,3.6499
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,4.0157
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,3.85
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,3.5147
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,3.5088
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,3.7067
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,3.4378
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,3.3725
+512,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,3.9417
+512,1,1,prefill_layer0,native_bf16,Native BF16,1,97.4391
+512,1,1,prefill_layer0,native_bf16,Native BF16,2,103.1193
+512,1,1,prefill_layer0,native_bf16,Native BF16,3,97.2961
+512,1,1,prefill_layer0,native_bf16,Native BF16,4,97.6554
+512,1,1,prefill_layer0,native_bf16,Native BF16,5,98.5644
+512,1,1,prefill_layer0,native_bf16,Native BF16,6,96.9553
+512,1,1,prefill_layer0,native_bf16,Native BF16,7,96.8741
+512,1,1,prefill_layer0,native_bf16,Native BF16,8,98.8908
+512,1,1,prefill_layer0,native_bf16,Native BF16,9,105.5398
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,98.9425
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,100.1305
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,98.5076
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,115.9369
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,98.2875
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,101.2845
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,98.1143
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,99.2176
+512,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,143.95
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,100.8768
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,100.2753
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,101.0535
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,101.6705
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,103.0871
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,105.2706
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,99.8749
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,100.846
+512,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,100.6451
+512,1,1,prefill_layer0,pcr,PCR,1,100.6128
+512,1,1,prefill_layer0,pcr,PCR,2,106.1475
+512,1,1,prefill_layer0,pcr,PCR,3,97.0415
+512,1,1,prefill_layer0,pcr,PCR,4,98.4364
+512,1,1,prefill_layer0,pcr,PCR,5,99.8816
+512,1,1,prefill_layer0,pcr,PCR,6,99.1349
+512,1,1,prefill_layer0,pcr,PCR,7,98.7543
+512,1,1,prefill_layer0,pcr,PCR,8,100.9698
+512,1,1,prefill_layer0,pcr,PCR,9,104.3283
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,102.4158
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,126.0213
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,102.2418
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,107.4634
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,99.8849
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,98.5915
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,99.0885
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,109.9598
+512,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,105.2835
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,104.845
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,100.0809
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,99.5112
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,99.9039
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,99.4682
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,99.4885
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,100.4494
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,103.0755
+512,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,110.3994
+512,1,1,prefill_all,native_bf16,Native BF16,1,106.759
+512,1,1,prefill_all,native_bf16,Native BF16,2,99.5692
+512,1,1,prefill_all,native_bf16,Native BF16,3,104.6361
+512,1,1,prefill_all,native_bf16,Native BF16,4,102.8216
+512,1,1,prefill_all,native_bf16,Native BF16,5,98.1616
+512,1,1,prefill_all,native_bf16,Native BF16,6,99.0709
+512,1,1,prefill_all,native_bf16,Native BF16,7,97.8277
+512,1,1,prefill_all,native_bf16,Native BF16,8,98.8491
+512,1,1,prefill_all,native_bf16,Native BF16,9,99.9491
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,206.5217
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,186.4022
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,126.5325
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,132.097
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,126.2382
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,124.89
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,124.266
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,124.5447
+512,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,125.9763
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,182.5579
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,197.3051
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,156.4523
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,157.8807
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,157.7958
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,168.4852
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,159.4818
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,156.5083
+512,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,157.764
+512,1,1,prefill_all,pcr,PCR,1,140.5413
+512,1,1,prefill_all,pcr,PCR,2,135.9532
+512,1,1,prefill_all,pcr,PCR,3,103.441
+512,1,1,prefill_all,pcr,PCR,4,102.7886
+512,1,1,prefill_all,pcr,PCR,5,109.6658
+512,1,1,prefill_all,pcr,PCR,6,101.2743
+512,1,1,prefill_all,pcr,PCR,7,103.9524
+512,1,1,prefill_all,pcr,PCR,8,101.5381
+512,1,1,prefill_all,pcr,PCR,9,101.9221
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,167.2522
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,238.6375
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,132.8859
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,130.0807
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,130.1479
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,130.2322
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,130.8978
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,132.4787
+512,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,129.1747
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,188.1857
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,189.5049
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,161.4914
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,160.3797
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,161.3954
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,168.6374
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,161.479
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,161.0049
+512,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,160.919
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),1,105.2115
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),2,106.6647
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),3,111.9783
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),4,113.2143
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),5,106.6759
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),6,117.9354
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),7,131.0537
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),8,111.293
+512,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),9,224.5474
+512,1,1,prefill_all_batch1,pcr,PCR,1,102.3885
+512,1,1,prefill_all_batch1,pcr,PCR,2,102.4591
+512,1,1,prefill_all_batch1,pcr,PCR,3,101.6762
+512,1,1,prefill_all_batch1,pcr,PCR,4,102.1412
+512,1,1,prefill_all_batch1,pcr,PCR,5,100.472
+512,1,1,prefill_all_batch1,pcr,PCR,6,102.2254
+512,1,1,prefill_all_batch1,pcr,PCR,7,102.3553
+512,1,1,prefill_all_batch1,pcr,PCR,8,114.6046
+512,1,1,prefill_all_batch1,pcr,PCR,9,113.586
+512,1,1,fresh_prefill_all,native_bf16,Native BF16,1,115.9324
+512,1,1,fresh_prefill_all,native_bf16,Native BF16,2,99.5106
+512,1,1,fresh_prefill_all,native_bf16,Native BF16,3,100.9147
+512,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,884.0241
+512,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,813.311
+512,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1003.7506
+512,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,850.9588
+512,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,807.6084
+512,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,922.7295
+512,1,1,fresh_prefill_all,pcr,PCR,1,102.6011
+512,1,1,fresh_prefill_all,pcr,PCR,2,105.4903
+512,1,1,fresh_prefill_all,pcr,PCR,3,118.2938
+512,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,864.0099
+512,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,771.075
+512,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,898.8542
+512,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,839.8718
+512,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,895.7161
+512,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1106.873
+2048,1,1,projection,native_bf16,Native BF16,1,0.9044
+2048,1,1,projection,native_bf16,Native BF16,2,1.4655
+2048,1,1,projection,native_bf16,Native BF16,3,0.9105
+2048,1,1,projection,native_bf16,Native BF16,4,0.8847
+2048,1,1,projection,native_bf16,Native BF16,5,0.9936
+2048,1,1,projection,native_bf16,Native BF16,6,0.914
+2048,1,1,projection,native_bf16,Native BF16,7,1.5609
+2048,1,1,projection,native_bf16,Native BF16,8,0.9798
+2048,1,1,projection,native_bf16,Native BF16,9,0.9396
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,6.2173
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,8.2002
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,3.8897
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,3.3222
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,3.3894
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,5.747
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,3.5069
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,3.4461
+2048,1,1,projection,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,3.4455
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,10.3638
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,10.6191
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,10.414
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,10.284
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,10.355
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,10.4921
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,10.7935
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,11.111
+2048,1,1,projection,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,10.5802
+2048,1,1,projection,pcr,PCR,1,2.5903
+2048,1,1,projection,pcr,PCR,2,5.6896
+2048,1,1,projection,pcr,PCR,3,4.1564
+2048,1,1,projection,pcr,PCR,4,2.2288
+2048,1,1,projection,pcr,PCR,5,2.2148
+2048,1,1,projection,pcr,PCR,6,3.035
+2048,1,1,projection,pcr,PCR,7,3.4963
+2048,1,1,projection,pcr,PCR,8,2.2767
+2048,1,1,projection,pcr,PCR,9,2.6036
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,5.4229
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,4.8446
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,7.3112
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,4.9182
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,8.606
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,5.1155
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,5.0485
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,4.7171
+2048,1,1,projection,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,5.1196
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,12.5384
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,16.8761
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,11.7683
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,11.8022
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,14.488
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,12.1473
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,13.8483
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,11.7944
+2048,1,1,projection,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,11.8768
+2048,1,1,prefill_layer0,native_bf16,Native BF16,1,371.5122
+2048,1,1,prefill_layer0,native_bf16,Native BF16,2,368.9213
+2048,1,1,prefill_layer0,native_bf16,Native BF16,3,371.5396
+2048,1,1,prefill_layer0,native_bf16,Native BF16,4,370.9683
+2048,1,1,prefill_layer0,native_bf16,Native BF16,5,370.5258
+2048,1,1,prefill_layer0,native_bf16,Native BF16,6,375.1766
+2048,1,1,prefill_layer0,native_bf16,Native BF16,7,368.8256
+2048,1,1,prefill_layer0,native_bf16,Native BF16,8,368.871
+2048,1,1,prefill_layer0,native_bf16,Native BF16,9,377.189
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,378.0444
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,372.0315
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,372.086
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,372.3861
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,374.3226
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,372.8162
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,371.3941
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,371.5112
+2048,1,1,prefill_layer0,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,371.1462
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,387.4552
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,378.4503
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,380.4529
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,380.1667
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,383.2618
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,388.002
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,377.3735
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,379.6658
+2048,1,1,prefill_layer0,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,382.747
+2048,1,1,prefill_layer0,pcr,PCR,1,377.1389
+2048,1,1,prefill_layer0,pcr,PCR,2,370.3085
+2048,1,1,prefill_layer0,pcr,PCR,3,370.7803
+2048,1,1,prefill_layer0,pcr,PCR,4,375.4956
+2048,1,1,prefill_layer0,pcr,PCR,5,374.0858
+2048,1,1,prefill_layer0,pcr,PCR,6,370.4163
+2048,1,1,prefill_layer0,pcr,PCR,7,369.6015
+2048,1,1,prefill_layer0,pcr,PCR,8,374.9044
+2048,1,1,prefill_layer0,pcr,PCR,9,375.5859
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,372.6056
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,372.4689
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,375.4955
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,374.7819
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,378.1813
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,382.7526
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,372.8013
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,376.3632
+2048,1,1,prefill_layer0,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,372.5775
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,388.2824
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,379.289
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,380.1362
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,381.4184
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,379.7771
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,378.4367
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,378.6232
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,378.1272
+2048,1,1,prefill_layer0,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,380.846
+2048,1,1,prefill_all,native_bf16,Native BF16,1,378.3688
+2048,1,1,prefill_all,native_bf16,Native BF16,2,369.4911
+2048,1,1,prefill_all,native_bf16,Native BF16,3,371.0732
+2048,1,1,prefill_all,native_bf16,Native BF16,4,369.5463
+2048,1,1,prefill_all,native_bf16,Native BF16,5,371.1152
+2048,1,1,prefill_all,native_bf16,Native BF16,6,380.1358
+2048,1,1,prefill_all,native_bf16,Native BF16,7,370.6236
+2048,1,1,prefill_all,native_bf16,Native BF16,8,378.6724
+2048,1,1,prefill_all,native_bf16,Native BF16,9,369.3335
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,434.9053
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,430.6035
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,428.7935
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,4,429.5526
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,5,428.5349
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,6,429.9216
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,7,428.1337
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,8,432.5698
+2048,1,1,prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,9,432.0482
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,613.0253
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,619.8535
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,617.324
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,4,619.7922
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,5,626.6757
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,6,629.1113
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,7,650.0568
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,8,631.3307
+2048,1,1,prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,9,634.2159
+2048,1,1,prefill_all,pcr,PCR,1,395.049
+2048,1,1,prefill_all,pcr,PCR,2,386.3946
+2048,1,1,prefill_all,pcr,PCR,3,383.7214
+2048,1,1,prefill_all,pcr,PCR,4,384.1128
+2048,1,1,prefill_all,pcr,PCR,5,384.1465
+2048,1,1,prefill_all,pcr,PCR,6,385.7173
+2048,1,1,prefill_all,pcr,PCR,7,383.338
+2048,1,1,prefill_all,pcr,PCR,8,388.5662
+2048,1,1,prefill_all,pcr,PCR,9,386.3849
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,444.9453
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,448.5607
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,442.5894
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,4,447.7746
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,5,442.5106
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,6,442.3959
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,7,445.6872
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,8,442.5854
+2048,1,1,prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,9,446.1685
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,626.0905
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,634.3098
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,667.2666
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,4,638.9409
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,5,639.3572
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,6,645.5846
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,7,645.4659
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,8,647.0253
+2048,1,1,prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,9,649.3967
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),1,395.3613
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),2,389.632
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),3,395.2197
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),4,389.907
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),5,391.7865
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),6,389.4796
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),7,391.5093
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),8,390.0807
+2048,1,1,prefill_all_batch1,pcr_batch1,PCR (batch size 1),9,389.7865
+2048,1,1,prefill_all_batch1,pcr,PCR,1,385.9098
+2048,1,1,prefill_all_batch1,pcr,PCR,2,384.1926
+2048,1,1,prefill_all_batch1,pcr,PCR,3,384.042
+2048,1,1,prefill_all_batch1,pcr,PCR,4,384.0579
+2048,1,1,prefill_all_batch1,pcr,PCR,5,384.014
+2048,1,1,prefill_all_batch1,pcr,PCR,6,383.409
+2048,1,1,prefill_all_batch1,pcr,PCR,7,383.4315
+2048,1,1,prefill_all_batch1,pcr,PCR,8,386.0966
+2048,1,1,prefill_all_batch1,pcr,PCR,9,384.2916
+2048,1,1,fresh_prefill_all,native_bf16,Native BF16,1,380.6709
+2048,1,1,fresh_prefill_all,native_bf16,Native BF16,2,374.7978
+2048,1,1,fresh_prefill_all,native_bf16,Native BF16,3,369.977
+2048,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,2270.4001
+2048,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,2125.6884
+2048,1,1,fresh_prefill_all,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,2019.9885
+2048,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,3236.9615
+2048,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,2266.7931
+2048,1,1,fresh_prefill_all,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,2119.8159
+2048,1,1,fresh_prefill_all,pcr,PCR,1,384.3409
+2048,1,1,fresh_prefill_all,pcr,PCR,2,383.8493
+2048,1,1,fresh_prefill_all,pcr,PCR,3,383.9421
+2048,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,3127.85
+2048,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,2110.0108
+2048,1,1,fresh_prefill_all,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,2730.75
+2048,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,2693.1543
+2048,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,2550.6797
+2048,1,1,fresh_prefill_all,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,2548.3499

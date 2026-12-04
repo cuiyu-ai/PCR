@@ -1,0 +1,155 @@
+{
+  "schema": "pcr-standalone-baseline-provenance-v1",
+  "sources": {
+    "outputs/qkv_certified_recovery/certified_kernels.cu": {
+      "sha256": "2f98cc021a17f3ff6809655ff8e98652f2de1fb87228f7ed7e5eef9ae7de7847",
+      "bytes": 8776
+    },
+    "outputs/qkv_recovery_optimized/fast_compute.cu": {
+      "sha256": "3532506646a6748c8e9eec29ae6dcd9f808ca2b4b34d51839bebf5be2f82464e",
+      "bytes": 6450
+    },
+    "outputs/qkv_final_comparison/lean_paths.py": {
+      "sha256": "e0532048eb2c7545ea06bfceb24e8097b436653e10415d24b9bc8a5a505f56c6",
+      "bytes": 10362
+    },
+    "outputs/qkv_pow_demo/qkv_math.py": {
+      "sha256": "3e0b4b524e3d222c061045f0e3b75ae3d064c5b40c15437742ffa30648aacd75",
+      "bytes": 3516
+    },
+    "outputs/qkv_final_comparison/benchmark.py": {
+      "sha256": "bc12e570cd2fe2e8c11e01d9001938cbfb2c6ceca2def79a5fbe8a25ca91e89e",
+      "bytes": 14895
+    }
+  },
+  "extracted_functions": [
+    {
+      "marker": "__device__ __forceinline__ uint32_t outbits(",
+      "source": "outputs/qkv_certified_recovery/certified_kernels.cu",
+      "line_start": 28,
+      "line_end": 38,
+      "utf8_sha256": "d5d6f93e74159465e59bf77b510b6ee788662e1743eb59b80508ad407c12c01f"
+    },
+    {
+      "marker": "__device__ __forceinline__ float decode(",
+      "source": "outputs/qkv_certified_recovery/certified_kernels.cu",
+      "line_start": 39,
+      "line_end": 43,
+      "utf8_sha256": "64e7afef9487c133c22a7872b97086262ffc6e954cf2e74639e03da2bd8d8037"
+    },
+    {
+      "marker": "__device__ __forceinline__ float dot32(",
+      "source": "outputs/qkv_certified_recovery/certified_kernels.cu",
+      "line_start": 51,
+      "line_end": 56,
+      "utf8_sha256": "77f9440c54d9dfedf1abebf55f4c47899bd8cfb6eb3d063dc29740eae6b459c5"
+    },
+    {
+      "marker": "extern \"C\" __global__ void gemm32(",
+      "source": "outputs/qkv_certified_recovery/certified_kernels.cu",
+      "line_start": 58,
+      "line_end": 61,
+      "utf8_sha256": "22b738fc985afa6777eeb035e055c563524ad301758cd650f6e0fe477591d004"
+    },
+    {
+      "marker": "template<int MODE> __device__ void opt_tiled_body(",
+      "source": "outputs/qkv_recovery_optimized/fast_compute.cu",
+      "line_start": 5,
+      "line_end": 69,
+      "utf8_sha256": "e87ab710d13f02fb09cd4690a4872c6c67e4fb6185e8be4716e3cdb511b2ad36"
+    },
+    {
+      "marker": "extern \"C\" __global__ void opt_gemm(",
+      "source": "outputs/qkv_recovery_optimized/fast_compute.cu",
+      "line_start": 70,
+      "line_end": 72,
+      "utf8_sha256": "0da7454516b74a43d1c67799311dde7a1edff68dc5eb377a6ac47435b279a523"
+    },
+    {
+      "marker": "extern \"C\" __global__ void opt_encode_flat(",
+      "source": "outputs/qkv_recovery_optimized/fast_compute.cu",
+      "line_start": 76,
+      "line_end": 82,
+      "utf8_sha256": "39b3e3f16e01c6b9929bea39013484d1becf04e5c6ea1c7ee38cdce212ea6fb9"
+    },
+    {
+      "marker": "extern \"C\" __global__ void opt_reference(",
+      "source": "outputs/qkv_recovery_optimized/fast_compute.cu",
+      "line_start": 83,
+      "line_end": 85,
+      "utf8_sha256": "5553ce1323ffcc47b931cae504601f149728a7aefc7c0624c4b799f6e4a3484c"
+    },
+    {
+      "marker": "def canonical(",
+      "source": "outputs/qkv_pow_demo/qkv_math.py",
+      "line_start": 9,
+      "utf8_sha256": "75755427c38a65bbc87c850404435d0cfdc3e4df8ef37ac2e0f8314b0c30510b"
+    },
+    {
+      "marker": "def array_digest(",
+      "source": "outputs/qkv_pow_demo/qkv_math.py",
+      "line_start": 13,
+      "utf8_sha256": "3382c6bcf75b0531328d2c0710130060f7c0dd76f5f25418814a466ae8e19d96"
+    },
+    {
+      "marker": "def make_factors(",
+      "source": "outputs/qkv_pow_demo/qkv_math.py",
+      "line_start": 26,
+      "utf8_sha256": "8550a92a42cd6816a7df5348372a59a34a49fed75d4221d61e2774bc14939ebd"
+    }
+  ],
+  "copy": {
+    "_ordered_recompute.py": {
+      "source": "outputs/qkv_final_comparison/lean_paths.py",
+      "byte_identical": false,
+      "original_copy_sha256": "e0532048eb2c7545ea06bfceb24e8097b436653e10415d24b9bc8a5a505f56c6",
+      "release_sha256": "b9c4ca62454cef7f3e644bc9c6321edb06a575f8c584715d73cfdf5b170bdf7b",
+      "source_code_ast_sha256": "aeec9287617573146d7e324640512366f62d4b2a98b722e76258332c7c30d692",
+      "prior_release_sha256": "3fde13dac5669502d2988173fb5ec568c12bcb3cee9f87949147a2c5eeeab48c",
+      "class_name_normalization": {
+        "release": "OrderedRecompute",
+        "archive": "LeanScheme2",
+        "rule": "Rename exactly one top-level ClassDef.name; retain every other AST name, operation and literal."
+      }
+    }
+  },
+  "low_rank_correction_source": "outputs/qkv_final_comparison/benchmark.py:P1Port.__call__",
+  "scope": "Local comparison code extraction; source identity does not by itself establish packaged binary parity. GPU parity is run separately by package integrator.",
+  "packaged_gpu_parity": "not_run_during_extraction",
+  "factor_function_ast_sha256": {
+    "canonical": "d1b56ce503affb90945d3701aec5244b263a6b309eaa19ab3436aadf5a6473bb",
+    "array_digest": "2b37f55b0ef610a5cee472b6f82205dedf22a549a337408c7118cf9adfe4d86b",
+    "make_factors": "1203bf0ee9c42a70de203ad8e85348521db2c9c1c8b24c6318781dd751eca0c6"
+  },
+  "packaging_adjustments": [
+    "Core comments/docstrings revised; release bytes are checked separately from original source bytes. Executable AST matches the original source.",
+    "Factor docstrings revised; executable function ASTs match the original source.",
+    "Public implementations use canonical module paths. The ordered core uses one renamed class; executable structure is compared after that single-name normalization."
+  ],
+  "factor_ast_fingerprint": {
+    "schema": "ast-nonempty-fields-v1",
+    "encoding": "SHA256 of canonical ASCII JSON; node type and sorted ast.iter_fields pairs; omit node fields None/empty-list; preserve list slots, meaningful scalars and bytes hex.",
+    "source_and_extracted_functions_match": true,
+    "scope": "Original extraction including docstrings; preserved historical evidence."
+  },
+  "original_copy": {
+    "_scheme2_core.py": {
+      "source": "outputs/qkv_final_comparison/lean_paths.py",
+      "byte_identical": true
+    }
+  },
+  "factor_function_code_ast_sha256": {
+    "canonical": "d1b56ce503affb90945d3701aec5244b263a6b309eaa19ab3436aadf5a6473bb",
+    "array_digest": "2b37f55b0ef610a5cee472b6f82205dedf22a549a337408c7118cf9adfe4d86b",
+    "make_factors": "fad170751028b330f0ae663c41567c9260acdb88cb5764199b12afb812e434ac"
+  },
+  "code_ast_fingerprint": {
+    "schema": "ast-code-nonempty-fields-v1",
+    "encoding": "SHA256 of canonical ASCII JSON of node types and sorted nonempty AST fields. Remove leading string docstrings from modules, classes and functions; comments are absent from the AST. Preserve executable literals, operations and import order.",
+    "source_and_release_code_match": true
+  },
+  "original_packaging_adjustments": [
+    "Factor sampler import sorting and splitting one semicolon; function ASTs identical to source.",
+    "Local ruff I001 exception preserves _scheme2_core.py byte identity."
+  ]
+}

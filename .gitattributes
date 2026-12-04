@@ -1,0 +1,2 @@
+# This extracted reference is verified byte for byte in the baseline tests.
+baselines/_ordered_recompute.py text eol=lf

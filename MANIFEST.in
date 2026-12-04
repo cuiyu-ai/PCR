@@ -1,0 +1,10 @@
+include .gitattributes
+include README.md
+include docs/pcr-architecture.png
+recursive-include examples *.py
+recursive-include baselines *.py *.cu *.md *.json *.toml
+recursive-include benchmarks *.py *.md
+recursive-include benchmarks/results *.csv *.png
+recursive-include tests *.py
+recursive-exclude * __pycache__
+global-exclude *.py[cod]

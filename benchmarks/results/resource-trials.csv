@@ -1,0 +1,217 @@
+context_tokens,window,batch_size,scope,probe,method_id,method_name,trial,torch_peak_allocated_bytes,torch_peak_reserved_bytes,torch_added_peak_allocated_bytes,torch_added_peak_reserved_bytes,cupy_sampled_peak_used_bytes,cupy_sampled_peak_total_bytes,nvml_sampled_peak_device_used_bytes,wall_seconds,calls,units,unit,calls_per_second,units_per_second,energy_method,energy_j,energy_j_per_call,mean_board_power_w,max_temperature_c,mean_gpu_utilization_pct,mean_sm_clock_mhz
+128,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1011825152,1084227584,8716288,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1011825152,1084227584,8716288,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1014727168,1084227584,11618304,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,pcr,PCR,1,1004452352,1084227584,1343488,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1014727168,1084227584,11618304,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,native_bf16,Native BF16,1,1004452352,1084227584,1343488,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,native_bf16,Native BF16,2,1004452352,1084227584,1343488,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1011825152,1084227584,8716288,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,pcr,PCR,2,1004452352,1084227584,1343488,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1014727168,1084227584,11618304,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1011825152,1084227584,8716288,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1014727168,1084227584,11618304,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1011825152,1084227584,8716288,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1014727168,1084227584,11618304,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1011825152,1084227584,8716288,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1014727168,1084227584,11618304,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,pcr,PCR,3,1004452352,1084227584,1343488,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,memory,native_bf16,Native BF16,3,1004452352,1084227584,1343488,0,9764864,10649600,1327833088,,,,,,,,,,,,,
+128,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,,,,,,,,1.3063563,1280,1280,qkv,979.8245700656092,979.8245700656092,nvml_total_energy_counter,20.17,0.015757812500000003,15.439891857986984,73,61.04545454545455,729.5454545454545
+128,0,1,projection,sustained,native_bf16,Native BF16,1,,,,,,,,1.3016578,12688,12688,qkv,9747.569599321725,9747.569599321725,nvml_total_energy_counter,17.662,0.0013920239596469104,13.568850430581676,73,70.25641025641026,832
+128,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,,,,,,,,1.3170835,632,632,qkv,479.8480885987866,479.8480885987866,nvml_total_energy_counter,17.331,0.02742246835443038,13.158619024534131,73,65.52380952380952,832
+128,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,,,,,,,,1.3020536,1032,1032,qkv,792.5940990447705,792.5940990447705,nvml_total_energy_counter,22.355,0.021661821705426357,17.16903205828086,74,80.46341463414635,832
+128,0,1,projection,sustained,pcr,PCR,1,,,,,,,,1.3046129,1392,1392,qkv,1066.983164124776,1066.983164124776,nvml_total_energy_counter,10.931,0.007852729885057471,8.378730579775809,74,48.48837209302326,832
+128,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,,,,,,,,1.3104888,856,856,qkv,653.1913893502943,653.1913893502943,nvml_total_energy_counter,17.183,0.02007359813084112,13.111901452343584,73,59.7,832
+128,0,1,projection,sustained,native_bf16,Native BF16,2,,,,,,,,1.301823,12768,12768,qkv,9807.784929287622,9807.784929287622,nvml_total_energy_counter,17.714,0.001387374686716792,13.607072543656088,73,82.48780487804878,832
+128,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,,,,,,,,1.3064125,600,600,qkv,459.2730090993465,459.2730090993465,nvml_total_energy_counter,17.122,0.028536666666666665,13.106120769665019,74,69.51219512195122,832
+128,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,,,,,,,,1.3096442,592,592,qkv,452.03116999258276,452.03116999258276,nvml_total_energy_counter,14.553,0.024582770270270272,11.11217840692915,73,40.325581395348834,832
+128,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,,,,,,,,1.3078841,1232,1232,qkv,941.9794919136947,941.9794919136947,nvml_total_energy_counter,19.747,0.01602840909090909,15.09843265163939,74,75.19047619047619,832
+128,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,,,,,,,,1.304174,952,952,qkv,729.9639465286074,729.9639465286074,nvml_total_energy_counter,21.28,0.02235294117647059,16.316841157698285,74,83.9047619047619,832
+128,0,1,projection,sustained,pcr,PCR,2,,,,,,,,1.3066646,1832,1832,qkv,1402.043033843574,1402.043033843574,nvml_total_energy_counter,11.395,0.006219978165938864,8.720677058213715,74,55.26315789473684,832
+128,0,1,projection,sustained,pcr,PCR,3,,,,,,,,1.3016932,1584,1584,qkv,1216.8766034884409,1216.8766034884409,nvml_total_energy_counter,10.83,0.006837121212121212,8.319932838244833,73,30.317073170731707,781.390243902439
+128,0,1,projection,sustained,native_bf16,Native BF16,3,,,,,,,,1.3015123,11568,11568,qkv,8888.121917864319,8888.121917864319,nvml_total_energy_counter,16.751,0.0014480463347164593,12.870412365676453,74,69.28888888888889,800.9555555555555
+128,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,,,,,,,,1.3037708,776,776,qkv,595.1966403910872,595.1966403910872,nvml_total_energy_counter,19.079,0.024586340206185567,14.63370709023396,74,58.714285714285715,832
+128,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,,,,,,,,1.3068241,1248,1248,qkv,954.9869795024441,954.9869795024441,nvml_total_energy_counter,19.782,0.01585096153846154,15.1374618818248,74,64.36363636363636,832
+128,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,,,,,,,,1.3034539,744,744,qkv,570.7911879353769,570.7911879353769,nvml_total_energy_counter,15.974,0.021470430107526882,12.255132306558751,74,69.02439024390245,832
+128,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,,,,,,,,1.3056856,656,656,qkv,502.4180399937014,502.4180399937014,nvml_total_energy_counter,18.022,0.027472560975609753,13.802710238973303,74,58.853658536585364,832
+128,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1013825024,1086324736,10716160,0,11829248,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1013825024,1086324736,10716160,0,10649600,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1016727040,1086324736,13618176,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,pcr,PCR,1,1012514304,1086324736,9405440,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1018791424,1086324736,15682560,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,native_bf16,Native BF16,1,1010810368,1086324736,7701504,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,native_bf16,Native BF16,2,1010810368,1086324736,7701504,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1013825024,1086324736,10716160,0,12124160,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,pcr,PCR,2,1012514304,1086324736,9405440,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1018791424,1086324736,15682560,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1013825024,1086324736,10716160,0,10649600,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1016727040,1086324736,13618176,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1013825024,1086324736,10716160,0,12124160,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1018791424,1086324736,15682560,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1013825024,1086324736,10716160,0,10059776,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1016727040,1086324736,13618176,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,pcr,PCR,3,1012514304,1086324736,9405440,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,memory,native_bf16,Native BF16,3,1010810368,1086324736,7701504,0,9764864,12713984,1332027392,,,,,,,,,,,,,
+128,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,,,,,,,,1.328344,21,2688,prefill_tokens,15.809157868744844,2023.57220719934,nvml_total_energy_counter,21.691,1.0329047619047618,16.329354444330686,75,74.11363636363636,832
+128,0,1,prefill_all,sustained,native_bf16,Native BF16,1,,,,,,,,1.3618475,25,3200,prefill_tokens,18.357415202509824,2349.7491459212574,nvml_total_energy_counter,19.024,0.7609600000000001,13.969258672501876,75,48.71111111111111,832
+128,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,,,,,,,,1.4771519,7,896,prefill_tokens,4.738849132577361,606.5726889699022,nvml_total_energy_counter,15.655,2.236428571428571,10.59809759578551,74,25.28846153846154,832
+128,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,,,,,,,,1.3359942,13,1664,prefill_tokens,9.730581165696677,1245.5143892091746,nvml_total_energy_counter,17.264,1.3279999999999998,12.922211788045187,74,42.36363636363637,753.9545454545455
+128,0,1,prefill_all,sustained,pcr,PCR,1,,,,,,,,1.3353441,18,2304,prefill_tokens,13.479671644185196,1725.397970455705,nvml_total_energy_counter,16.881,0.9378333333333333,12.641685390305017,74,32.52272727272727,832
+128,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,,,,,,,,1.3572001,15,1920,prefill_tokens,11.052165410244223,1414.6771725112606,nvml_total_energy_counter,18.501,1.2334,13.631740816995224,74,53.116279069767444,832
+128,0,1,prefill_all,sustained,native_bf16,Native BF16,2,,,,,,,,1.3050979,31,3968,prefill_tokens,23.753007341441588,3040.3849397045233,nvml_total_energy_counter,19.413,0.626225806451613,14.87474617804534,75,79.4047619047619,832
+128,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,,,,,,,,1.5130961,18,2304,prefill_tokens,11.89613799149968,1522.705662911959,nvml_total_energy_counter,22.442,1.2467777777777778,14.831840489179768,75,80.4375,832
+128,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,,,,,,,,1.3771523,10,1280,prefill_tokens,7.261360998344191,929.4542077880565,nvml_total_energy_counter,15.886,1.5886,11.535398081969582,74,25.704545454545453,832
+128,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,,,,,,,,1.366536,10,1280,prefill_tokens,7.31777282120632,936.674921114409,nvml_total_energy_counter,15.947,1.5947,11.669652317977718,74,50.18181818181818,832
+128,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,,,,,,,,1.4174747,11,1408,prefill_tokens,7.76027960146308,993.3157889872742,nvml_total_energy_counter,17.01,1.5463636363636366,12.000214183717,74,34.02127659574468,832
+128,0,1,prefill_all,sustained,pcr,PCR,2,,,,,,,,1.3297556,30,3840,prefill_tokens,22.560536688095166,2887.748696076181,nvml_total_energy_counter,19.542,0.6514000000000001,14.695933598625192,75,76.3170731707317,832
+128,0,1,prefill_all,sustained,pcr,PCR,3,,,,,,,,1.3048275,30,3840,prefill_tokens,22.991544859377964,2942.9177420003793,nvml_total_energy_counter,19.992,0.6664,15.321565494289475,75,80.21951219512195,832
+128,0,1,prefill_all,sustained,native_bf16,Native BF16,3,,,,,,,,1.3205972,36,4608,prefill_tokens,27.260394009619286,3489.3304332312687,nvml_total_energy_counter,21.106,0.5862777777777778,15.98216322130624,75,74.79545454545455,832
+128,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,,,,,,,,1.326526,20,2560,prefill_tokens,15.076975498407116,1929.8528637961108,nvml_total_energy_counter,21.675,1.08375,16.339672196398713,76,82.975,832
+128,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,,,,,,,,1.3348026,23,2944,prefill_tokens,17.23101228601143,2205.569572609463,nvml_total_energy_counter,22.749,0.9890869565217391,17.04296949975974,76,93.075,832
+128,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,,,,,,,,1.3475279,22,2816,prefill_tokens,16.326192578276117,2089.752650019343,nvml_total_energy_counter,22.268,1.0121818181818183,16.525075287866024,76,85.16666666666667,832
+128,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,,,,,,,,1.3054677,20,2560,prefill_tokens,15.320179886488193,1960.9830254704887,nvml_total_energy_counter,21.859,1.09295,16.74419060693727,76,76.61904761904762,832
+512,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1015115264,1098907648,10190848,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1015115264,1098907648,10190848,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1020474880,1098907648,15550464,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,pcr,PCR,1,1007447552,1098907648,2523136,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1020474880,1098907648,15550464,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,native_bf16,Native BF16,1,1007447552,1098907648,2523136,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,native_bf16,Native BF16,2,1007447552,1098907648,2523136,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1015115264,1098907648,10190848,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,pcr,PCR,2,1007447552,1098907648,2523136,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1020474880,1098907648,15550464,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1015115264,1098907648,10190848,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1020474880,1098907648,15550464,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1015115264,1098907648,10190848,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1020474880,1098907648,15550464,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1015115264,1098907648,10190848,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1020474880,1098907648,15550464,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,pcr,PCR,3,1007447552,1098907648,2523136,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,memory,native_bf16,Native BF16,3,1007447552,1098907648,2523136,0,14286848,17825792,1352998912,,,,,,,,,,,,,
+512,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,,,,,,,,1.3100392,920,920,qkv,702.269061872347,702.269061872347,nvml_total_energy_counter,23.188,0.025204347826086954,17.700233702930415,76,80.04545454545455,832
+512,0,1,projection,sustained,native_bf16,Native BF16,1,,,,,,,,1.3016754,5464,5464,qkv,4197.667098878876,4197.667098878876,nvml_total_energy_counter,23.299,0.00426409224011713,17.8992397029244,76,93.92857142857143,832
+512,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,,,,,,,,1.3566933,200,200,qkv,147.41725340576238,147.41725340576238,nvml_total_energy_counter,18.869,0.094345,13.90808077256665,76,53.4,832
+512,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,,,,,,,,1.3312256,368,368,qkv,276.43699159631547,276.43699159631547,nvml_total_energy_counter,24.057,0.06537228260869565,18.071317138131956,77,44.361702127659576,787.8297872340426
+512,0,1,projection,sustained,pcr,PCR,1,,,,,,,,1.3088727,424,424,qkv,323.9428861187188,323.9428861187188,nvml_total_energy_counter,11.244,0.026518867924528303,8.590598612072815,77,19.58139534883721,827.8139534883721
+512,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,,,,,,,,1.3265236,208,208,qkv,156.80082887330462,156.80082887330462,nvml_total_energy_counter,12.628,0.06071153846153846,9.519619552942745,75,32.833333333333336,753.5
+512,0,1,projection,sustained,native_bf16,Native BF16,2,,,,,,,,1.3029435,5056,5056,qkv,3880.444547288505,3880.444547288505,nvml_total_energy_counter,21.945,0.004340387658227848,16.842633621488577,76,69.06818181818181,796.3181818181819
+512,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,,,,,,,,1.331051,328,328,qkv,246.42181253761126,246.42181253761126,nvml_total_energy_counter,23.997,0.07316158536585365,18.028610473978834,76,78.27272727272727,832
+512,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,,,,,,,,1.3063023,608,608,qkv,465.4359102024087,465.4359102024087,nvml_total_energy_counter,19.156,0.03150657894736842,14.664293249732468,76,74.25,832
+512,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,,,,,,,,1.3103052,872,872,qkv,665.4938101443847,665.4938101443847,nvml_total_energy_counter,22.633,0.025955275229357797,17.27307500573149,76,74.33333333333333,832
+512,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,,,,,,,,1.3224616,392,392,qkv,296.41692431750005,296.41692431750005,nvml_total_energy_counter,25.627,0.065375,19.378256427256563,77,82.91489361702128,752.6170212765958
+512,0,1,projection,sustained,pcr,PCR,2,,,,,,,,1.3079736,1432,1432,qkv,1094.823320593015,1094.823320593015,nvml_total_energy_counter,14.607,0.010200418994413407,11.16765659490375,77,66.95238095238095,778.7619047619048
+512,0,1,projection,sustained,pcr,PCR,3,,,,,,,,1.3041856,1488,1488,qkv,1140.9419027475844,1140.9419027475844,nvml_total_energy_counter,14.955,0.010050403225806451,11.466926179832072,76,55.926829268292686,832
+512,0,1,projection,sustained,native_bf16,Native BF16,3,,,,,,,,1.3025013,5576,5576,qkv,4280.993807837274,4280.993807837274,nvml_total_energy_counter,22.484,0.004032281205164993,17.262170870769957,77,87.76190476190476,832
+512,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,,,,,,,,1.327123,392,392,qkv,295.3757865698959,295.3757865698959,nvml_total_energy_counter,25.412,0.0648265306122449,19.148187470189274,77,95.9090909090909,690.5454545454545
+512,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,,,,,,,,1.3035957,896,896,qkv,687.3296682399305,687.3296682399305,nvml_total_energy_counter,23.122,0.02580580357142857,17.737094407414816,77,80.6,805.75
+512,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,,,,,,,,1.3012611,560,560,qkv,430.35175646148184,430.35175646148184,nvml_total_energy_counter,18.331,0.032733928571428574,14.08710365659897,77,71.58536585365853,832
+512,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,,,,,,,,1.3025471,304,304,qkv,233.3888732315323,233.3888732315323,nvml_total_energy_counter,21.974,0.0722828947368421,16.870023356545033,77,70.76190476190476,832
+512,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1032191488,1098907648,27267072,0,27262976,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1032191488,1098907648,27267072,0,15466496,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1033567744,1098907648,28643328,0,14286848,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,pcr,PCR,1,1055784448,1098907648,50860032,0,14286848,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1053654528,1098907648,48730112,0,14286848,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,native_bf16,Native BF16,1,1033666048,1098907648,28741632,0,14286848,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,native_bf16,Native BF16,2,1033666048,1098907648,28741632,0,14286848,30801920,1376067584,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1032191488,1098907648,27267072,0,33161216,35520512,1384456192,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,pcr,PCR,2,1056243200,1098907648,51318784,0,14286848,35520512,1384456192,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1055391232,1098907648,50466816,0,14286848,35520512,1384456192,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1032191488,1098907648,27267072,0,14286848,35520512,1384456192,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1033567744,1098907648,28643328,0,14286848,35520512,1384456192,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1032191488,1098907648,27267072,0,33161216,40239104,1392844800,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1059552768,1098907648,54628352,0,14286848,40239104,1392844800,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1032191488,1098907648,27267072,0,17825792,40239104,1392844800,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1033567744,1098907648,28643328,0,14286848,40239104,1392844800,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,pcr,PCR,3,1059945984,1098907648,55021568,0,14286848,40239104,1392844800,,,,,,,,,,,,,
+512,0,1,prefill_all,memory,native_bf16,Native BF16,3,1033666048,1098907648,28741632,0,14286848,40239104,1392844800,,,,,,,,,,,,,
+512,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,,,,,,,,1.3765894,11,5632,prefill_tokens,7.990763258819223,4091.2707885154423,nvml_total_energy_counter,24.297,2.208818181818182,17.650143172684608,78,98.8125,832
+512,0,1,prefill_all,sustained,native_bf16,Native BF16,1,,,,,,,,1.3806206,14,7168,prefill_tokens,10.140367310179204,5191.868062811753,nvml_total_energy_counter,25.766,1.8404285714285713,18.662621722434096,78,97.90384615384616,832
+512,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,,,,,,,,1.3456944,8,4096,prefill_tokens,5.9448861494853515,3043.7817085365,nvml_total_energy_counter,27.112,3.389,20.147219160605854,78,98.69767441860465,748.6279069767442
+512,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,,,,,,,,1.3184428,8,4096,prefill_tokens,6.067764183626321,3106.695262016676,nvml_total_energy_counter,25.218,3.15225,19.12710964783607,78,79.1219512195122,801.3658536585366
+512,0,1,prefill_all,sustained,pcr,PCR,1,,,,,,,,1.3214306,13,6656,prefill_tokens,9.837822735450503,5036.965240550658,nvml_total_energy_counter,24.127,1.8559230769230768,18.2582422414011,78,97.85365853658537,817.8048780487804
+512,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,,,,,,,,1.4269959,11,5632,prefill_tokens,7.708501475021757,3946.7527552111396,nvml_total_energy_counter,27.441,2.4946363636363635,19.22990808873382,79,98.69565217391305,832
+512,0,1,prefill_all,sustained,native_bf16,Native BF16,2,,,,,,,,1.3610462,14,7168,prefill_tokens,10.286204832723532,5266.536874354449,nvml_total_energy_counter,25.693,1.835214285714286,18.87739005479755,79,98.74468085106383,832
+512,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,,,,,,,,1.352629,8,4096,prefill_tokens,5.914408163657588,3028.176979792685,nvml_total_energy_counter,26.879,3.359875,19.87167212886904,79,97.74468085106383,745.1914893617021
+512,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,,,,,,,,1.3155132,10,5120,prefill_tokens,7.601596091928229,3892.0171990672534,nvml_total_energy_counter,25.47,2.5469999999999997,19.3612652461412,79,69.54761904761905,832
+512,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,,,,,,,,1.3289883,9,4608,prefill_tokens,6.772068648008413,3467.2991477803075,nvml_total_energy_counter,23.009,2.5565555555555557,17.31316972466951,79,75.16666666666667,832
+512,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,,,,,,,,1.3282455,8,4096,prefill_tokens,6.022982950064578,3083.767270433064,nvml_total_energy_counter,26.762,3.34525,20.14838371370353,79,92.69767441860465,811.8139534883721
+512,0,1,prefill_all,sustained,pcr,PCR,2,,,,,,,,1.3668987,11,5632,prefill_tokens,8.04741419389747,4120.276067275505,nvml_total_energy_counter,23.175,2.106818181818182,16.954438540324897,79,79.7872340425532,830.3617021276596
+512,0,1,prefill_all,sustained,pcr,PCR,3,,,,,,,,1.3167502,8,4096,prefill_tokens,6.07556391485644,3110.6887244064974,nvml_total_energy_counter,19.179,2.397375,14.565405040378955,79,53.340425531914896,832
+512,0,1,prefill_all,sustained,native_bf16,Native BF16,3,,,,,,,,1.3715356,14,7168,prefill_tokens,10.207536720155131,5226.258800719427,nvml_total_energy_counter,25.558,1.8255714285714286,18.634587392408918,79,98.68888888888888,832
+512,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,,,,,,,,1.4905437,7,3584,prefill_tokens,4.696272910348084,2404.491730098219,nvml_total_energy_counter,25.213,3.601857142857143,16.91530412694375,79,54.59183673469388,832
+512,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,,,,,,,,1.3908654,8,4096,prefill_tokens,5.751814661576886,2944.9291067273657,nvml_total_energy_counter,21.267,2.658375,15.290480300969453,79,70,832
+512,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,,,,,,,,1.3621388,6,3072,prefill_tokens,4.404837451220096,2255.276775024689,nvml_total_energy_counter,19.497,3.2495,14.3135192977397,79,67.51063829787235,832
+512,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,,,,,,,,1.460614,6,3072,prefill_tokens,4.10786148838776,2103.2250820545332,nvml_total_energy_counter,22.731,3.7885000000000004,15.56263324875703,79,66.375,832
+2048,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1027784192,1235222528,15597568,0,37093376,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1027784192,1235222528,15597568,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1044823552,1235222528,32636928,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,pcr,PCR,1,1018609152,1235222528,6422528,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1044823552,1235222528,32636928,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,native_bf16,Native BF16,1,1018609152,1235222528,6422528,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,native_bf16,Native BF16,2,1018609152,1235222528,6422528,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1027784192,1235222528,15597568,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,pcr,PCR,2,1018609152,1235222528,6422528,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1044823552,1235222528,32636928,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1027784192,1235222528,15597568,0,46530560,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1044823552,1235222528,32636928,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1027784192,1235222528,15597568,0,37093376,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1044823552,1235222528,32636928,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1027784192,1235222528,15597568,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1044823552,1235222528,32636928,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,pcr,PCR,3,1018609152,1235222528,6422528,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,memory,native_bf16,Native BF16,3,1018609152,1235222528,6422528,0,32374784,46530560,1520771072,,,,,,,,,,,,,
+2048,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,,,,,,,,1.3263956,256,256,qkv,193.00425906117303,193.00425906117303,nvml_total_energy_counter,18.982,0.0741484375,14.310964240231195,78,64.62222222222222,707.6
+2048,0,1,projection,sustained,native_bf16,Native BF16,1,,,,,,,,1.3062002,1720,1720,qkv,1316.7966135665881,1316.7966135665881,nvml_total_energy_counter,22.813,0.013263372093023255,17.46516345656661,78,80.25581395348837,832
+2048,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,,,,,,,,1.4029576,88,88,qkv,62.72463259046461,62.72463259046461,nvml_total_energy_counter,24.092,0.2737727272727273,17.172293731471285,78,70.81818181818181,832
+2048,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,,,,,,,,1.3968601,104,104,qkv,74.45269572808328,74.45269572808328,nvml_total_energy_counter,27.01,0.2597115384615385,19.336224150149324,79,86.97777777777777,624.8444444444444
+2048,0,1,projection,sustained,pcr,PCR,1,,,,,,,,1.3042979,592,592,qkv,453.8840398347648,453.8840398347648,nvml_total_energy_counter,18.97,0.03204391891891892,14.544223371056566,78,74.33333333333333,750.5714285714286
+2048,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,,,,,,,,1.3578254,248,248,qkv,182.6449851357914,182.6449851357914,nvml_total_energy_counter,20.71,0.08350806451612904,15.252329202267095,78,53.523809523809526,832
+2048,0,1,projection,sustained,native_bf16,Native BF16,2,,,,,,,,1.3037763,1752,1752,qkv,1343.7888079419758,1343.7888079419758,nvml_total_energy_counter,22.561,0.01287728310502283,17.304348913229976,78,61.888888888888886,832
+2048,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,,,,,,,,1.319098,88,88,qkv,66.71225337313831,66.71225337313831,nvml_total_energy_counter,24.821,0.2820568181818182,18.81664592016666,79,79.14285714285714,749.3333333333334
+2048,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,,,,,,,,1.3312813,216,216,qkv,162.24970635432197,162.24970635432197,nvml_total_energy_counter,20.522,0.09500925925925925,15.415224415756459,79,63.651162790697676,832
+2048,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,,,,,,,,1.324447,400,400,qkv,302.01284007589584,302.01284007589584,nvml_total_energy_counter,24.576,0.06144,18.55566889426304,79,92.38636363636364,832
+2048,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,,,,,,,,1.3047076,96,96,qkv,73.57970475530303,73.57970475530303,nvml_total_energy_counter,25.956,0.270375,19.894112673215055,79,95.36585365853658,595.8048780487804
+2048,0,1,projection,sustained,pcr,PCR,2,,,,,,,,1.3137684,568,568,qkv,432.3440874358068,432.3440874358068,nvml_total_energy_counter,18.505,0.032579225352112676,14.085435454224655,79,57.666666666666664,811.6666666666666
+2048,0,1,projection,sustained,pcr,PCR,3,,,,,,,,1.3027298,592,592,qkv,454.4303814958405,454.4303814958405,nvml_total_energy_counter,18.74,0.0316554054054054,14.385177954783869,78,69.09302325581395,832
+2048,0,1,projection,sustained,native_bf16,Native BF16,3,,,,,,,,1.3049622,1664,1664,qkv,1275.1327203194085,1275.1327203194085,nvml_total_energy_counter,21.774,0.013085336538461539,16.685540776583412,79,78.76190476190476,832
+2048,0,1,projection,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,,,,,,,,1.3138296,96,96,qkv,73.06883632397991,73.06883632397991,nvml_total_energy_counter,26.938,0.28060416666666665,20.503419925993445,79,95.44444444444444,670.6888888888889
+2048,0,1,projection,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,,,,,,,,1.3092925,376,376,qkv,287.17799880469795,287.17799880469795,nvml_total_energy_counter,23.249,0.06183244680851063,17.75691833566602,79,96.14285714285714,794.6666666666666
+2048,0,1,projection,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,,,,,,,,1.3207109,200,200,qkv,151.4335953462639,151.4335953462639,nvml_total_energy_counter,18.87,0.09435,14.28775972092,79,34.214285714285715,832
+2048,0,1,projection,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,,,,,,,,1.3908902,96,96,qkv,69.02054525943169,69.02054525943169,nvml_total_energy_counter,26.253,0.27346875,18.87496223641521,79,65.73333333333333,818.0222222222222
+2048,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,1122893312,1361051648,110706688,0,126746624,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,1122893312,1361051648,110706688,0,37093376,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,1128136192,1361051648,115949568,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,pcr,PCR,1,1200094720,1361051648,187908096,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,1201012224,1361051648,188825600,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,native_bf16,Native BF16,1,1128201728,1361051648,116015104,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,native_bf16,Native BF16,2,1128201728,1361051648,116015104,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,1122893312,1361051648,110706688,0,131465216,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,pcr,PCR,2,1193737728,1361051648,181551104,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,1220410880,1361051648,208224256,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,1122893312,1361051648,110706688,0,46530560,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,1128136192,1361051648,115949568,0,32374784,136183808,1766137856,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,1122893312,1361051648,110706688,0,145620992,155058176,1791303680,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,1233976832,1361051648,221790208,0,32374784,155058176,1791303680,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,1122893312,1361051648,110706688,0,37093376,155058176,1791303680,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,1128136192,1361051648,115949568,0,32374784,155058176,1791303680,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,pcr,PCR,3,1237777920,1361051648,225591296,0,32374784,155058176,1791303680,,,,,,,,,,,,,
+2048,0,1,prefill_all,memory,native_bf16,Native BF16,3,1128201728,1361051648,116015104,0,32374784,155058176,1791303680,,,,,,,,,,,,,
+2048,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,1,,,,,,,,1.7706319,4,8192,prefill_tokens,2.259080501147641,4626.596866350369,nvml_total_energy_counter,33.81,8.4525,19.09487793595044,81,100,819.1311475409836
+2048,0,1,prefill_all,sustained,native_bf16,Native BF16,1,,,,,,,,1.3141272,1,2048,prefill_tokens,0.7609613437725055,1558.4488320460912,nvml_total_energy_counter,14.053,14.053,10.69378976403502,80,30.483870967741936,832
+2048,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,1,,,,,,,,1.5042188,2,4096,prefill_tokens,1.3295938064329471,2723.0081155746757,nvml_total_energy_counter,28.449,14.2245,18.912807099605455,80,70.5,826.5263157894736
+2048,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,1,,,,,,,,1.315303,2,4096,prefill_tokens,1.5205621822500213,3114.1113492480436,nvml_total_energy_counter,25.38,12.69,19.29593409275277,80,74.19354838709677,741.1612903225806
+2048,0,1,prefill_all,sustained,pcr,PCR,1,,,,,,,,1.3363573,3,6144,prefill_tokens,2.244908603410181,4597.572819784051,nvml_total_energy_counter,22.686,7.562,16.975998858987786,80,58.214285714285715,832
+2048,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,1,,,,,,,,1.3529208,2,4096,prefill_tokens,1.478283133794676,3027.5238580114965,nvml_total_energy_counter,21.02,10.51,15.536755736182045,79,30.94736842105263,832
+2048,0,1,prefill_all,sustained,native_bf16,Native BF16,2,,,,,,,,1.3532371,3,6144,prefill_tokens,2.216906409083818,4540.22432580366,nvml_total_energy_counter,23.344,7.781333333333333,17.250487737884217,80,91,832
+2048,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,2,,,,,,,,1.6478129,2,4096,prefill_tokens,1.2137300296653826,2485.7191007547035,nvml_total_energy_counter,27.404,13.702,16.63052886647507,80,79.09803921568627,832
+2048,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,2,,,,,,,,1.5058468,2,4096,prefill_tokens,1.3281563569414896,2720.0642190161707,nvml_total_energy_counter,20.808,10.404,13.818138737619257,80,65.54901960784314,832
+2048,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,2,,,,,,,,1.8466943,2,4096,prefill_tokens,1.0830162848285176,2218.017351328804,nvml_total_energy_counter,24.437,12.2185,13.232834476177244,79,31.06451612903226,832
+2048,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,2,,,,,,,,1.3253095,2,4096,prefill_tokens,1.5090814636128391,3090.5988374790945,nvml_total_energy_counter,25.436,12.718,19.19249805422809,80,58.91111111111111,748.5333333333333
+2048,0,1,prefill_all,sustained,pcr,PCR,2,,,,,,,,1.8121349,3,6144,prefill_tokens,1.6555058897657122,3390.4760622401786,nvml_total_energy_counter,27.324,9.108,15.078347643986108,80,41.36206896551724,829.4137931034483
+2048,0,1,prefill_all,sustained,pcr,PCR,3,,,,,,,,1.782311,4,8192,prefill_tokens,2.244277233322355,4596.279773844183,nvml_total_energy_counter,30.178,7.5445,16.93194958680051,80,69.13333333333334,832
+2048,0,1,prefill_all,sustained,native_bf16,Native BF16,3,,,,,,,,1.3151405,3,6144,prefill_tokens,2.2811250965201055,4671.744197673176,nvml_total_energy_counter,22.758,7.585999999999999,17.30461498220152,80,62.5,832
+2048,0,1,prefill_all,sustained,perturb_recompute_fp32,Perturb-and-Recompute FP32,3,,,,,,,,1.4670478,2,4096,prefill_tokens,1.3632820961934573,2792.0017330042006,nvml_total_energy_counter,25.415,12.7075,17.323907237378357,80,61.54761904761905,799.0238095238095
+2048,0,1,prefill_all,sustained,low_rank_corrected_bf16,Low-Rank Corrected BF16,3,,,,,,,,1.943618,3,6144,prefill_tokens,1.5435131800590445,3161.114992760923,nvml_total_energy_counter,28.777,9.592333333333334,14.805892927519707,80,47.611111111111114,826.6111111111111
+2048,0,1,prefill_all,sustained,low_rank_corrected_bf16_commitment,Low-Rank Corrected BF16 + commitment,3,,,,,,,,1.3530957,3,6144,prefill_tokens,2.2171380782600965,4540.6987842766775,nvml_total_energy_counter,26.038,8.679333333333334,19.243280427245466,80,64.78260869565217,832
+2048,0,1,prefill_all,sustained,perturb_recompute_fp32_commitment,Perturb-and-Recompute FP32 + commitment,3,,,,,,,,1.5560425,2,4096,prefill_tokens,1.2853119371739525,2632.318847332255,nvml_total_energy_counter,28.494,14.247,18.311839168917302,80,58.93023255813954,767.4651162790698

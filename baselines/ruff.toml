@@ -1,0 +1,9 @@
+target-version = "py310"
+line-length = 100
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[lint.per-file-ignores]
+# The import order is part of the executable-code fingerprint.
+"_ordered_recompute.py" = ["I001"]
