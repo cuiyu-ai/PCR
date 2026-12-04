@@ -30,3 +30,37 @@ Optional CUDA activity profiling and Nsight diagnostics run separately from the 
 The comparison runner, report, export, and merge commands use the
 `pcr-comparison-v2` schema and descriptive method IDs. The
 `native_receipt_matches` field counts receipts equal to the native result.
+
+## Matched QKV snapshot benchmark
+
+Build the optional CPU Merkle worker against OpenSSL 3. For example, on Linux:
+
+```sh
+c++ -O3 -std=c++17 -shared -fPIC benchmarks/cpu_merkle.cpp -lcrypto -o libpcr_cpu_merkle.so
+python -m benchmarks.reuse_ablation --checkpoint /path/to/Qwen2.5-0.5B-Instruct \
+  --tokens-json /path/to/window-a.json --tokens-json /path/to/window-b.json \
+  --cpu-merkle-lib ./libpcr_cpu_merkle.so --output qkv-snapshot.json
+```
+
+On Windows, supply the built DLL and use `--openssl-dll-dir` if its dependencies are outside the default search path. The standard-library CPU reference is available when `--cpu-merkle-lib` is omitted. The GPU snapshot control copies to preallocated storage on the same side stream used by the GPU hash worker. The host control uses asynchronous pinned copies and one CPU worker. Both construct the same per-layer commitment as PCR. The independent Python reference checks all receipts before timing.
+
+## Read-only linear probe benchmark
+
+Prepare a fixed subset of [Stanford SST-2](https://huggingface.co/datasets/stanfordnlp/sst2) with `pyarrow` and `tokenizers` available for data preparation:
+
+```sh
+python -m benchmarks.fetch_probe_fixture --output-dir /path/to/sst2-fixture
+python -m benchmarks.prepare_probe_data --fixture-dir /path/to/sst2-fixture \
+  --tokenizer /path/to/Qwen2.5-0.5B-Instruct/tokenizer.json --output sst2-tokenized.json
+```
+
+The external components use the pinned [DMI revision](https://github.com/ProjectDMX/DMI/tree/86e937b549315f473be500683eb15a88818d4abc) and [xMIx LinearProbe source](https://github.com/mishaster/xMIx/blob/a1292229e413e71affc6fb45da4886680b118624/vllm/activations_extractor/read_activations.py). Supply a DMI checkout or source directory of that revision and the pinned xMIx source file:
+
+```sh
+python -m benchmarks.probe_ablation --checkpoint /path/to/Qwen2.5-0.5B-Instruct \
+  --dataset sst2-tokenized.json --tokens-json /path/to/window-a.json \
+  --tokens-json /path/to/window-b.json --dmi-source /path/to/DMI \
+  --xmix-source /path/to/read_activations.py --output linear-probe.json
+```
+
+The runner uses one fixed pre-residual post-MLP activation and one learned head. The DMI adapter uses the pinned fused head arithmetic with direct dense score storage. The xMIx adapter executes the pinned `LinearProbe` class with an explicit BF16-to-FP32 conversion. Both run inside the same Qwen benchmark driver. Held-out classification uses the final prompt position. The timing harness scores every position and waits for the entire GPU score vector, logits, and KV cache.

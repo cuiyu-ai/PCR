@@ -1,10 +1,10 @@
 # PCR — Prefill Computation Reuse
 
-PCR provides a mechanism for reusing native inference computation, enabling auxiliary tasks to directly consume intermediate results produced during inference, thereby avoiding redundant recomputation while preserving the numerical behavior of the primary inference path. PCR lets one native LLM prefill serve both inference and a read-only auxiliary task. The current implementation shares packed BF16 QKV between attention and a CUDA consumer, with output commitments as the case study.
+PCR lets a single native BF16 prefill serve inference and a read-only auxiliary task. We evaluate output commitments over the packed QKV tensor that attention already uses, and a trained sentiment probe over a post-MLP activation.
 
 ## Architecture
 
-![PCR architecture showing one packed QKV projection shared by native inference and a read-only commitment consumer](docs/pcr-architecture.png)
+![QKV commitment case study showing one packed projection shared by attention and a read-only CUDA consumer](docs/pcr-architecture.png)
 
 | Design goal | How PCR achieves it |
 | --- | --- |
@@ -16,7 +16,46 @@ The commitment adds a hash pass and extends QKV buffer lifetimes. A verifier can
 
 ## Benchmark results
 
-**Qwen2.5-0.5B-Instruct · NVIDIA GeForce MX570 · batch size 1 · all 24 layers.** At 2,048 tokens, PCR finishes in **385.12 ms**, or **4.05%** above Native BF16. PCR takes **13.3%** less time than Low-Rank Corrected BF16 + commitment and **39.2%** less than Perturb-and-Recompute FP32 + commitment.
+**Qwen2.5-0.5B-Instruct · NVIDIA GeForce MX570 · input batch size 1.** At 2,048 tokens, reusing QKV for commitment cuts the projection count from 48 to 24 and saves **15.46 ms (3.87%)** versus duplicate projection with the same receipt. Direct reuse also avoids **18 MiB** of additional GPU snapshot capacity.
+
+### Matched QKV reuse ablation
+
+All committed configurations hash the same packed BF16 QKV bytes and produce the same task-bound receipts. The duplicate-projection control runs a second projection on the producer stream. The GPU snapshot control copies to preallocated GPU storage on the hash stream. The host snapshot control copies asynchronously to pinned memory and uses one OpenSSL CPU worker. B1 and B4 submit one and four layers at a time.
+
+| Configuration | 128 tokens (ms) | 512 tokens (ms) | 2,048 tokens (ms) | QKV projections | Extra snapshot at 2,048 tokens |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1. Native BF16 | 80.24 | 104.05 | 369.06 | 24 | 0 |
+| 2. Duplicate projection · side stream B4 | 124.44 | 117.66 | 399.49 | 48 | 0 |
+| 3. Direct reuse · same stream B1 | 108.86 | 129.96 | 393.62 | 24 | 0 |
+| 4. Direct reuse · same stream B4 | 101.07 | 120.60 | 386.41 | 24 | 0 |
+| 5. Direct reuse · side stream B1 | 117.92 | 122.72 | 389.37 | 24 | 0 |
+| **6. PCR · direct reuse, side stream B4** | **100.83** | **115.27** | **384.03** | **24** | **0** |
+| 7. GPU snapshot · side stream B4 | 99.14 | 109.69 | 385.17 | 24 | 18 MiB GPU |
+| 8. Host snapshot · CPU Merkle B4 | 147.98 | 531.88 | 884.60 | 24 | 108 MiB pinned host |
+
+At 2,048 tokens, PCR saves **1.15 ms (0.30%)** versus the GPU snapshot and finishes sooner in 16 of 18 paired trials. The GPU snapshot has lower aggregate latency at 128 and 512 tokens. Snapshot capacity is separate from hash scratch and retained producer output.
+
+Latency is the mean of two input-window medians with nine randomized trials per window on the same checkpoint and GPU. Timing ends with last-token logits, the full KV cache, and requested receipts ready. All 1,008 layer receipts match the independent Python reference, and the logits and KV cache match bit for bit. [Eight-configuration trial data](benchmarks/results/qkv-snapshot-ablation.json) · [Earlier six-configuration run](benchmarks/results/qkv-reuse-ablation.json)
+
+### Read-only sentiment probe
+
+One frozen linear head scores BF16 activations from the same layer-11 post-MLP output before residual addition. The prompt requests a review summary, and the auxiliary head predicts sentiment. We train the head on 256 examples and evaluate it on 128 disjoint examples. [Stanford SST-2](https://huggingface.co/datasets/stanfordnlp/sst2)
+
+| Configuration | 128 tokens (ms) | 512 tokens (ms) | 2,048 tokens (ms) | Held-out accuracy |
+| --- | ---: | ---: | ---: | ---: |
+| 1. Native BF16 | 63.50 | 109.92 | 369.17 | — |
+| 2. PyTorch linear head · same stream | 69.72 | 99.33 | 369.37 | 87.50% |
+| 3. DMI head component | 68.64 | 98.74 | 369.34 | 87.50% |
+| 4. xMIx LinearProbe component | 65.82 | 109.38 | 369.50 | 87.50% |
+| **5. PCR · linear head, side stream** | **73.74** | **109.84** | **369.30** | **87.50%** |
+
+The four scoring configurations have the same held-out predictions and ROC AUC of 0.9387. QKV, KV cache, and final logits match bit for bit. At 2,048 tokens the four scores-ready times span approximately 0.2 ms, with nine of 18 paired wins for PCR against each scoring control. Shorter-input timings vary substantially across the two windows.
+
+DMI and xMIx are pinned scoring components executed in the shared Qwen runner. The timing covers the entire per-token score vector, last-token logits, and KV cache. Held-out classification reads the final prompt position. [Probe trial data](benchmarks/results/linear-probe-ablation.json) · [Benchmark commands and scope](benchmarks/README.md#read-only-linear-probe-benchmark)
+
+### Arithmetic baselines
+
+In a separate six-configuration run at 2,048 tokens, PCR finishes in **385.12 ms**, or **4.05%** above Native BF16. It takes **13.3%** less time than Low-Rank Corrected BF16 with commitment and **39.2%** less than Perturb-and-Recompute FP32 with commitment. The table reports output differences for each arithmetic path.
 
 | Metric | 1. Native<br>BF16 | 2. Low-Rank<br>Corrected BF16 | 3. Perturb-and-<br>Recompute FP32 | **4. PCR** | 5. Low-Rank<br>Corrected BF16<br>+ commitment | 6. Perturb-and-<br>Recompute FP32<br>+ commitment |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -53,23 +92,6 @@ The commitment adds a hash pass and extends QKV buffer lifetimes. A verifier can
 Latency averages the medians of two input windows, with nine trials for prepared inputs and three for fresh factors. Fresh rows include factor generation for methods that use it. Producer timing includes receipt collection. Resource and throughput medians use three trials on the first window. FMA counts cover QKV arithmetic. Retained storage covers method-owned factors and scratch. The Torch peak measures runtime allocation growth above the shared warm state. Each layer's receipt payload contains a 32-byte Merkle root and a 32-byte task tag. Mismatch rates are relative to Native BF16, pool both windows, and include changes propagated across layers. Verification time is the mean total time for independent replay, output transfer, and CPU receipt checks across the two windows.
 
 Low-Rank Corrected BF16 multiplies BF16-encoded operands and corrects the FP32 result. Perturb-and-Recompute FP32 runs two ordered FP32 products and returns the clean result in BF16.
-
-### Matched QKV reuse ablation
-
-Both matched configurations hash the same packed BF16 QKV bytes with the same side-stream schedule and four-layer batches. The duplicate-projection control runs a second BF16 projection on the producer stream for commitment. Both configurations feed the first projection to attention. B1 and B4 are hash submission batches of one and four layers, respectively.
-
-| Metric | Native BF16 | Duplicate projection<br>side stream · B4 | **PCR reuse**<br>**side stream · B4** | Reuse<br>side stream · B1 | Reuse<br>same stream · B4 | Reuse<br>same stream · B1 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Full prefill · 128 tokens · ms | 47.58 | 55.18 | **56.19** | 73.68 | 62.01 | 71.22 |
-| Full prefill · 512 tokens · ms | 105.45 | 140.42 | **131.54** | 168.69 | 127.74 | 153.32 |
-| Full prefill · 2,048 tokens · ms | 369.25 | 399.55 | **383.87** | 389.57 | 386.23 | 393.41 |
-| Packed QKV projections per prefill | 24 | 48 | **24** | 24 | 24 | 24 |
-| Extra QKV multiply-accumulate terms · 2,048 tokens · billion | 0.00 | 50.73 | **0.00** | 0.00 | 0.00 | 0.00 |
-| Peak Torch allocation increase · 2,048 tokens · MiB | 110.58 | 218.58 | **214.14** | 197.02 | 205.14 | 196.92 |
-
-At 2,048 tokens, PCR saves **15.68 ms (3.92%)** versus the duplicate-projection control and adds **14.62 ms (3.96%)** over native prefill. It is faster than the duplicate-projection control in all 18 randomized trial blocks at this length. At 128 tokens, PCR is 1.01 ms slower than the matched control. On the side stream, batching four layers improves latency at all three lengths. The side-stream effect varies by input length.
-
-The ablation uses the same checkpoint, GPU, and input batch size as the main benchmark. Latency is the mean of the two input-window medians, with nine randomized trials per window and completion at logits, KV cache, and receipt readiness. Across the five commitment configurations, all 720 receipts match the independent CPU reference, and the last-token logits and KV cache match native prefill bit for bit. The duplicate QKV tensors also match the original tensors bit for bit. Peak Torch allocation growth averages separate probes above a shared warmed state. [Raw trial data](benchmarks/results/qkv-reuse-ablation.json)
 
 ## Quick start
 

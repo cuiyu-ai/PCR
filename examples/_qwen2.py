@@ -246,7 +246,11 @@ class QwenCuda:
 
     @torch.inference_mode()
     def forward(
-        self, input_ids: torch.Tensor, qkv_override: QKVOverride | None = None
+        self,
+        input_ids: torch.Tensor,
+        qkv_override: QKVOverride | None = None,
+        *,
+        post_mlp_observe: Callable[[int, torch.Tensor], None] | None = None,
     ) -> ModelOutput:
         if not isinstance(input_ids, torch.Tensor):
             raise TypeError("input_ids must be a torch tensor [B,L]")
@@ -305,10 +309,13 @@ class QwenCuda:
                 mlp = F.silu(F.linear(normalized, weights["gate_weight"])) * F.linear(
                     normalized, weights["up_weight"]
                 )
-                x = residual + F.linear(mlp, weights["down_weight"])
+                mlp_output = F.linear(mlp, weights["down_weight"])
+                if post_mlp_observe is not None:
+                    post_mlp_observe(layer, mlp_output)
+                x = residual + mlp_output
                 # Release large layer temporaries before the next projection.
                 del normalized, packed, query, key, value
-                del repeated_key, repeated_value, attention, mlp, residual
+                del repeated_key, repeated_value, attention, mlp, mlp_output, residual
             x = self._norm(x, self.final_norm_weight)
             logits = F.linear(x[:, -1, :], self.lm_head_weight)
         return logits, tuple(new_cache)
