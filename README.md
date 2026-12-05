@@ -1,6 +1,6 @@
 # PCR — Prefill Computation Reuse
 
-PCR lets a single native BF16 prefill serve inference and a read-only auxiliary task. We evaluate output commitments over the packed QKV tensor that attention already uses, and a trained sentiment probe over a post-MLP activation.
+PCR provides a mechanism for reusing native inference computation, enabling auxiliary tasks to directly consume intermediate results produced during inference, thereby avoiding redundant recomputation while preserving the numerical behavior of the primary inference path. PCR lets one native LLM prefill serve both inference and a read-only auxiliary task. The current implementation shares packed BF16 QKV between attention and a CUDA consumer, with output commitments as the case study.
 
 ## Architecture
 
